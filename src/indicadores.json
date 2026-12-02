@@ -1,0 +1,12 @@
+[
+  {
+    "id": "pqc",
+    "tipo": "auditoria",
+    "exemplo": "pqc.csv"
+  },
+  {
+    "id": "fpy",
+    "tipo": "rendimento",
+    "exemplo": "fpy.csv"
+  }
+]

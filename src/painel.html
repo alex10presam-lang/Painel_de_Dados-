@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Painel da Qualidade</title>
+<script>try{var tema=localStorage.getItem("painel-demonstracao-tema");if(tema==="dark"||tema==="light")document.documentElement.dataset.theme=tema}catch(e){}</script>
+<style>
+{{FONTES}}
+{{ESTILOS}}
+</style>
+</head>
+<body data-view="home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="pq-grad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" style="stop-color:var(--brand-hi)"></stop><stop offset="1" style="stop-color:var(--brand)"></stop></linearGradient>
+<pattern id="pq-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--surface)"></rect><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--brand);stroke-width:2"></line></pattern>
+<linearGradient id="pq-area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" style="stop-color:var(--ink);stop-opacity:.13"></stop><stop offset="1" style="stop-color:var(--ink);stop-opacity:0"></stop></linearGradient>
+</defs></svg>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="btn ghost home-link" href="#inicio" id="ir-inicio">Início</a>
+    <span class="doc-code hide-lg" id="doc-code">PAINEL DA QUALIDADE</span>
+    <div class="seg seg--top" id="view-switch" role="group" aria-label="Painel" hidden="">
+      <button type="button" data-v="pqc" title="Process Quality Control">PQC</button>
+      <button type="button" data-v="fpy" title="First Pass Yield">FPY</button>
+    </div>
+    <nav class="nav" id="nav-pqc" aria-label="Seções do PQC" hidden="">
+      <a href="#status">Status</a>
+      <a href="#evolucao">Evolução</a>
+      <a href="#projecao">Projeção</a>
+      <a href="#operadores">Operadores</a>
+      <a href="#pendencias">Pendências</a>
+      <a href="#registros">Registros</a>
+    </nav>
+        <nav class="nav" id="nav-fpy" aria-label="Seções do FPY" hidden="">
+      <a href="#f-familias">Famílias</a>
+      <a href="#f-evolucao">Evolução</a>
+      <a href="#f-perdas">Perdas</a>
+      <a href="#f-turnos">Linhas e turnos</a>
+      <a href="#f-registros">Registros</a>
+    </nav>
+    <div class="top-btns" hidden="">
+      <button type="button" class="btn solid" id="pq-atualizar" title="Importar uma planilha Excel ou CSV">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7 9l5-5 5 5M5 19h14"></path></svg><span class="hide-xs">Atualizar base</span>
+      </button>
+      <button type="button" class="btn ghost" id="pq-salvar" title="Baixar este painel com as duas bases atuais">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 19h14"></path></svg><span class="hide-xs">Salvar painel</span>
+      </button>
+      <input type="file" id="pq-arquivo" accept=".xlsx,.xlsm,.csv" hidden="">
+    </div>
+    <button type="button" class="btn ghost theme" id="pq-tema" aria-pressed="false">
+      <svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"></path></svg>
+      <svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg>
+      <span class="theme-lbl">Modo escuro</span>
+    </button>
+  </div>
+</header>
+<div class="aviso" id="pq-aviso" hidden="" role="status">
+  <div class="wrap aviso-in">
+    <span id="pq-aviso-txt"></span>
+    <button type="button" class="btn" id="pq-aviso-acao" hidden=""></button>
+    <button type="button" class="aviso-x" id="pq-aviso-fechar" aria-label="Fechar aviso">×</button>
+  </div>
+</div>
+<section class="home" id="view-home">
+  <div class="home-mark" aria-hidden="true">QA</div>
+  <div class="wrap home-in">
+    <p class="eyebrow">Indicador estratégico · Gestão da qualidade</p>
+    <h1 class="home-h1">Painel da <span class="acc">Qualidade</span></h1>
+    <p class="home-sub">Escolha o controle que você quer acompanhar</p>
+    <div class="home-cards">
+      <button type="button" class="home-card" data-abrir="pqc">
+        <span class="home-tag">PQC</span>
+        <span class="home-title">Process Quality Control</span>
+        <span class="home-desc">Auditorias de processo nas linhas: status, índice de aprovação, pendências e registros dia a dia.</span>
+        <span class="home-stats" id="home-pqc-stats"></span>
+        <span class="home-go">Abrir painel <span aria-hidden="true">→</span></span>
+      </button>
+      <button type="button" class="home-card" data-abrir="fpy">
+        <span class="home-tag">FPY</span>
+        <span class="home-title">First Pass Yield</span>
+        <span class="home-desc">Rendimento de primeira passagem por família: yield por mês, semana e dia, Pareto de defeitos, estações e modelos que mais derrubam o FPY.</span>
+        <span class="home-stats" id="home-fpy-stats"></span>
+        <span class="home-go">Abrir painel <span aria-hidden="true">→</span></span>
+      </button>
+    </div>
+    <p class="home-note">As bases iniciais de PQC e FPY são fictícias.</p>
+  </div>
+</section>
+<div id="view-pqc" class="view" hidden="">
+<span id="pq-base-nome" hidden>{{NOME_PQC}}</span>
+
+<section class="slab slab--compact" id="visao">
+  <div class="slab-mark" aria-hidden="true">PQC</div>
+  <div class="wrap">
+    <div class="hero-row">
+      <div class="slab-title">
+        <p class="eyebrow">Indicador estratégico · Gestão da qualidade</p>
+        <h1>Qualidade de processo <span class="acc">PQC</span></h1>
+        <p class="sub">Auditorias da qualidade · status e risco</p>
+      </div>
+      <div class="titleblock">
+        <div><span>Período</span><strong id="tb-periodo">—</strong></div>
+        <div><span>Registros no filtro</span><strong id="tb-registros">—</strong></div>
+        <div><span>Dados até</span><strong id="tb-corte">—</strong></div>
+        <div><span>Base</span><strong id="tb-base">—</strong></div>
+        <div class="span-2"><span>Filtros ativos</span><strong id="tb-filtros">—</strong></div>
+      </div>
+    </div>
+    <div class="kpis kpis--5" id="kpis"></div>
+  </div>
+</section>
+
+<section class="filters" id="filtros" aria-label="Filtros">
+  <div class="wrap">
+    <div class="fgroup">
+      <label class="lbl" for="f-periodo">Período</label>
+      <select id="f-periodo" class="sel"></select>
+    </div>
+    <div class="fgroup">
+      <span class="lbl" id="lbl-turno">Turno</span>
+      <div class="seg" id="f-turno" role="group" aria-labelledby="lbl-turno"></div>
+    </div>
+    <div class="fgroup">
+      <label class="lbl" for="f-linha">Linha</label>
+      <select id="f-linha" class="sel sel--sm"></select>
+    </div>
+    <div class="fgroup fgroup--grow">
+      <span class="lbl" id="lbl-tipo">Tipo de auditoria</span>
+      <div class="chips" id="f-tipo" role="group" aria-labelledby="lbl-tipo"></div>
+    </div>
+    <button type="button" class="btn ghost" id="f-limpar" hidden="">Limpar filtros</button>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <section class="sec" id="status">
+    <div class="sec-h">
+      <h2>Status das auditorias</h2>
+      <p>Quantidade e participação de cada status no filtro. O índice de aprovação é aprovadas ÷ total de auditorias.</p>
+    </div>
+    <div class="sgrid" id="sgrid"></div>
+    <div class="grid-2 grid-2--wide">
+      <div class="panel">
+        <div class="panel-h"><h3>Tipo de auditoria</h3><span class="lbl">% · quantidade · seta contra o período anterior</span></div>
+        <div class="tbl-wrap tbl-wrap--flat"><table class="tbl tbl--pn" id="t-tipos"></table></div>
+        <p class="note">Clique num tipo para filtrar o painel por ele.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-h panel-h--tools">
+          <h3>Modelo simplificado</h3>
+          <input type="search" class="search" id="s-modelo" placeholder="Buscar modelo" aria-label="Buscar modelo">
+        </div>
+        <div class="tbl-wrap tbl-wrap--flat"><table class="tbl tbl--pn" id="t-modelos"></table></div>
+        <button type="button" class="more" data-more="modelos" hidden=""></button>
+        <p class="note">Clique em ⊞ para abrir as linhas de cada modelo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="evolucao">
+    <div class="sec-h">
+      <h2>Evolução do índice de aprovação</h2>
+      <div class="seg" id="f-gran" role="group" aria-label="Agrupar por">
+        <button type="button" data-gran="mes">Mês</button>
+        <button type="button" data-gran="wk" aria-pressed="true">Semana</button>
+        <button type="button" data-gran="dia">Dia</button>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-h"><h3 id="evo-titulo">Por semana (WK)</h3><span class="lbl">Barras: auditorias · linha: índice de aprovação</span></div>
+      <div class="evo-scroll" id="evo-scroll"><div class="chart chart--evo" id="c-evo"></div></div>
+      <div class="legend">
+        <span><i class="sq st-A"></i>Aprovado</span><span><i class="sq st-E"></i>Em andamento</span><span><i class="sq st-G"></i>Aguardando atribuição</span>
+        <span><i class="sq st-N"></i>Não finalizado</span><span><i class="sq st-R"></i>Reprovado</span><span><i class="lg-line lg-good"></i>Índice de aprovação</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="projecao">
+    <div class="sec-h">
+      <h2>Projeção mensal</h2>
+      <p>Volume por mês, variação contra o mês anterior, índice de aprovação e projeção do mês corrente pelo ritmo atual.</p>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="panel">
+      <div class="panel-h"><h3>Auditorias por mês</h3><span class="lbl">Clique num mês para filtrar</span></div>
+      <div class="chart chart--volume" id="c-proj"></div>
+      <div class="legend">
+        <span><i class="sq st-A"></i>Auditorias no mês</span><span><i class="sq s-hatch"></i>Projeção do mês corrente</span><span><i class="lg-dash"></i>Média dos meses fechados</span><span><i class="sq st-txt-bg"></i>Abaixo do mês: índice de aprovação e pendências</span>
+      </div>
+    </div>
+    <div class="matrix-wrap"><table class="mx" id="t-matriz"></table></div>
+    <p class="note">Matriz mês × tipo de auditoria. A cor compara cada tipo com o próprio pico; a última coluna mostra o último mês fechado contra esse pico. Clique numa célula para filtrar o mês.</p>
+  </section>
+
+
+  <section class="sec" id="operadores">
+    <div class="sec-h">
+      <h2>Operadores</h2>
+      <p id="op-resumo">—</p>
+    </div>
+    <div class="panel">
+      <div class="panel-h panel-h--tools">
+        <h3>Status por operador</h3>
+        <input type="search" class="search" id="s-operador" placeholder="Buscar operador" aria-label="Buscar operador">
+      </div>
+      <div class="tbl-wrap tbl-wrap--flat"><table class="tbl tbl--pn" id="t-operadores"></table></div>
+      <button type="button" class="more" data-more="operadores" hidden=""></button>
+      <p class="note">Pendências: ✓ nenhuma · ! 1 a 2 · ✕ 3 ou mais (em andamento, aguardando atribuição ou não finalizado).</p>
+    </div>
+    <div class="grid-2 grid-2--op">
+      <div class="panel">
+        <div class="panel-h"><h3>Concentração da carga</h3><span class="lbl">Em laranja: operadores que somam 80%</span></div>
+        <div class="chart chart--pareto" id="c-pareto"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-h"><h3>Turnos</h3><span class="lbl">Auditorias · índice de aprovação</span></div>
+        <div class="hbars" id="c-turnos"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="sec" id="pendencias">
+    <div class="sec-h">
+      <h2>Pendências</h2>
+      <p>Auditorias sem resultado final, da mais antiga para a mais recente. Dias contados até o último registro da planilha.</p>
+    </div>
+    <div class="segbar segbar--status" id="pend-bar"></div>
+    <div class="tbl-wrap"><table class="tbl" id="t-pend"></table></div>
+    <button type="button" class="more" data-more="pend" hidden=""></button>
+
+    <div class="sec-h sec-h--sub" id="reprovacoes">
+      <h2>Reprovações</h2>
+      <p>Cada auditoria reprovada no filtro.</p>
+    </div>
+    <div class="tbl-wrap"><table class="tbl" id="t-reprov"></table></div>
+  </section>
+  <section class="sec" id="registros">
+    <div class="sec-h">
+      <h2>Registros das auditorias</h2>
+      <p>Escolha o mês e o dia para ver cada auditoria ao longo do dia. Os filtros de turno, linha e tipo do topo também valem aqui.</p>
+    </div>
+    <div class="reg-tools">
+      <div class="fgroup">
+        <label class="lbl" for="reg-mes">Mês</label>
+        <select id="reg-mes" class="sel sel--sm"></select>
+      </div>
+      <div class="fgroup">
+        <span class="lbl" id="lbl-regst">Status</span>
+        <div class="seg" id="reg-st" role="group" aria-labelledby="lbl-regst"></div>
+      </div>
+      <div class="fgroup fgroup--grow">
+        <label class="lbl" for="s-reg">Buscar</label>
+        <input type="search" class="search search--wide" id="s-reg" placeholder="Código, linha, operador, modelo ou auditoria">
+      </div>
+      <button type="button" class="btn ghost" id="reg-csv">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 19h14"></path></svg>Baixar CSV
+      </button>
+    </div>
+    <div class="days" id="reg-dias" role="group" aria-label="Dias do mês"></div>
+    <div class="day-panel">
+      <div class="day-sum" id="reg-resumo"></div>
+      <div class="panel day-chart">
+        <div class="panel-h"><h3 id="reg-graf-tit">Auditorias por dia</h3><span class="lbl">Aprovado · pendente · reprovado</span></div>
+        <div class="chart chart--day" id="c-dia"></div>
+      </div>
+    </div>
+    <div class="tbl-wrap"><table class="tbl tbl--reg" id="t-reg"></table></div>
+    <div class="pager">
+      <span class="pager-info" id="reg-info">—</span>
+      <div class="pager-ctrl">
+        <label class="lbl" for="reg-size">Por página</label>
+        <select id="reg-size" class="sel sel--xs"><option>25</option><option>50</option><option>100</option></select>
+        <button type="button" class="btn ghost" id="reg-prev">‹ Anterior</button>
+        <button type="button" class="btn ghost" id="reg-next">Próxima ›</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap">Fonte: <span id="foot-base">—</span> · arquivo independente, funciona sem internet · modelo simplificado derivado do campo Modelo</div></footer>
+</div>
+<div id="view-fpy" class="view" hidden="">
+<span id="fy-base-nome" hidden>{{NOME_FPY}}</span>
+<section class="slab slab--compact">
+  <div class="slab-mark" aria-hidden="true">FPY</div>
+  <div class="wrap">
+    <div class="hero-row">
+      <div class="slab-title">
+        <p class="eyebrow">Indicador estratégico · Gestão da qualidade</p>
+        <h1>First Pass Yield <span class="acc">FPY</span></h1>
+        <p class="sub">Rendimento de primeira passagem · produção, defeitos e onde o yield se perde</p>
+      </div>
+      <div class="titleblock">
+        <div><span>Período</span><strong id="f-tb-periodo">—</strong></div>
+        <div><span>Peças no filtro</span><strong id="f-tb-prod">—</strong></div>
+        <div><span>Dados até</span><strong id="f-tb-corte">—</strong></div>
+        <div><span>Base</span><strong id="f-tb-base">—</strong></div>
+        <div class="span-2"><span>Filtros ativos</span><strong id="f-tb-filtros">—</strong></div>
+      </div>
+    </div>
+    <div class="kpis kpis--5" id="f-kpis"></div>
+  </div>
+</section>
+
+<section class="filters" aria-label="Filtros FPY">
+  <div class="wrap">
+    <div class="fgroup">
+      <label class="lbl" for="f-f-periodo">Período</label>
+      <select id="f-f-periodo" class="sel"></select>
+    </div>
+    <div class="fgroup">
+      <span class="lbl" id="f-lbl-turno">Turno</span>
+      <div class="seg" id="f-f-turno" role="group" aria-labelledby="f-lbl-turno"></div>
+    </div>
+    <div class="fgroup">
+      <label class="lbl" for="f-f-linha">Linha</label>
+      <select id="f-f-linha" class="sel sel--sm"></select>
+    </div>
+    <div class="fgroup">
+      <label class="lbl" for="f-f-cat">Categoria</label>
+      <select id="f-f-cat" class="sel sel--sm sel--cs"></select>
+    </div>
+    <div class="fgroup">
+      <label class="lbl" for="f-f-est">Estação</label>
+      <select id="f-f-est" class="sel sel--sm sel--cs"></select>
+    </div>
+    <div class="fgroup">
+      <label class="lbl" for="f-f-def">Tipo de defeito</label>
+      <select id="f-f-def" class="sel sel--sm sel--cs" title="Escolha uma categoria (ex.: Solda) ou um tipo de defeito"></select>
+    </div>
+    <div class="fgroup fgroup--grow fgroup--fam">
+      <span class="lbl" id="f-lbl-fam">Família (banco de dados)</span>
+      <div class="chips" id="f-f-fam" role="group" aria-labelledby="f-lbl-fam"></div>
+    </div>
+    <div class="fgroup fgroup--dep" id="f-g-comp">
+      <span class="lbl" id="f-lbl-comp">Complementação <small class="f-av" id="f-av-comp"></small></span>
+      <div class="seg" id="f-f-comp" role="group" aria-labelledby="f-lbl-comp">
+        <button type="button" data-v="com" title="Inclui as categorias COMPLEMENTAÇÃO">Com</button>
+        <button type="button" data-v="sem" title="Tira as categorias COMPLEMENTAÇÃO (defeitos e produção)">Sem</button>
+        <button type="button" data-v="so" title="Só as categorias COMPLEMENTAÇÃO">Só compl.</button>
+        <button type="button" data-v="lado" class="seg-lado" title="Família com e sem complementação lado a lado: FPY de cada parte, peso na produção e nos defeitos, efeito no FPY da família e evolução. O restante do painel continua com tudo.">Lado a lado</button>
+      </div>
+    </div>
+    <div class="fgroup fgroup--dep" id="f-g-touch">
+      <span class="lbl" id="f-lbl-touch">Touch Up <small class="f-av" id="f-av-touch"></small></span>
+      <div class="seg" id="f-f-touch" role="group" aria-labelledby="f-lbl-touch">
+        <button type="button" data-v="com" title="Inclui os defeitos da estação Touch Up">Com</button>
+        <button type="button" data-v="sem" title="Tira os defeitos da estação Touch Up (a produção continua)">Sem</button>
+        <button type="button" data-v="so" title="Só os defeitos de Touch Up, sobre a produção das famílias que têm essa estação">Só Touch Up</button>
+        <button type="button" data-v="lado" class="seg-lado" title="Família com e sem Touch Up lado a lado: quanto a estação tira do FPY, peso na perda, onde agir e evolução. O restante do painel continua com tudo.">Lado a lado</button>
+      </div>
+    </div>
+    <button type="button" class="btn ghost" id="f-f-limpar" hidden="">Limpar filtros</button>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="sec" id="f-familias">
+    <div class="sec-h">
+      <h2>Yield por família</h2>
+      <p>FPY = 1 − defeitos ÷ peças produzidas, como no Power BI. A linha fina mostra o FPY mês a mês. Clique numa família para filtrar.</p>
+    </div>
+    <div class="fgrid" id="f-fgrid"></div>
+    <p class="note note--warn" id="f-fora" hidden=""></p>
+    <p class="note note--def" id="f-def-nota" hidden=""></p>
+    <div id="f-lado" hidden=""></div>
+    <div class="grid-2 grid-2--wide">
+      <div class="panel">
+        <div class="panel-h"><h3>Por categoria (sub-processo)</h3><span class="lbl">Perda: p.p. que a categoria tira do FPY do filtro</span></div>
+        <div class="tbl-wrap tbl-wrap--flat"><table class="tbl tbl--pn" id="f-t-cat"></table></div>
+        <button type="button" class="more" data-fmore="cat" hidden=""></button>
+        <p class="note">Clique numa categoria para filtrar o painel por ela. Seta: FPY contra o período anterior.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-h panel-h--tools">
+          <h3>Por modelo</h3>
+          <input type="search" class="search" id="f-s-modelo" placeholder="Buscar modelo ou PN" aria-label="Buscar modelo">
+        </div>
+        <div class="tbl-wrap tbl-wrap--flat"><table class="tbl tbl--pn" id="f-t-mod"></table></div>
+        <button type="button" class="more" data-fmore="modelos" hidden=""></button>
+        <p class="note">Índice = defeitos ÷ produzido do próprio modelo. Perda = p.p. que o modelo tira do FPY do filtro. Cor do FPY: comparado com a família.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="f-evolucao">
+    <div class="sec-h">
+      <h2>Evolução do yield</h2>
+      <div class="seg" id="fy-gran" role="group" aria-label="Agrupar por">
+        <button type="button" data-gran="mes">Mês</button>
+        <button type="button" data-gran="wk" aria-pressed="true">Semana</button>
+        <button type="button" data-gran="dia">Dia</button>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-h"><h3 id="f-evo-titulo">Yield por semana (WK)</h3><span class="lbl">Barras: peças produzidas · linha: FPY</span></div>
+      <div class="evo-scroll" id="f-evo-scroll"><div class="chart chart--evo" id="f-c-evo"></div></div>
+      <div class="legend"><span><i class="sq st-E"></i>Peças produzidas</span><span><i class="lg-line lg-good"></i>FPY</span><span><i class="lg-dash"></i>FPY acumulado do filtro</span></div>
+    </div>
+    <div class="mx-h">
+      <h3>FPY mês a mês</h3>
+      <div class="seg" id="f-mx-por" role="group" aria-label="Linhas da matriz">
+        <button type="button" data-por="fam" aria-pressed="true">Família</button>
+        <button type="button" data-por="cat">Categoria</button>
+        <button type="button" data-por="est">Estação</button>
+      </div>
+    </div>
+    <div class="reg-tools pz-tools" id="f-pz-tools" hidden="">
+      <div class="fgroup">
+        <span class="lbl" id="f-lbl-pz">Atalho</span>
+        <div class="seg seg--sm" id="f-pz-pre" role="group" aria-labelledby="f-lbl-pz"></div>
+      </div>
+      <div class="fgroup">
+        <label class="lbl" for="f-pz-add" id="f-pz-add-lbl">Selecionar categoria</label>
+        <select id="f-pz-add" class="sel sel--sm sel--cs"></select>
+      </div>
+      <div class="fgroup fgroup--grow">
+        <span class="lbl" id="f-lbl-pzsel">Em paralelo</span>
+        <div class="chips" id="f-pz-chips" role="group" aria-labelledby="f-lbl-pzsel"></div>
+      </div>
+      <button type="button" class="btn ghost" id="f-pz-limpar" hidden="">Limpar seleção</button>
+    </div>
+    <p class="note pz-nota" id="f-pz-nota" hidden=""></p>
+    <div id="f-pz-box" hidden="">
+      <div class="pz-grid" id="f-pz-cards"></div>
+      <div class="panel">
+        <div class="panel-h panel-h--tools">
+          <h3 id="f-pz-tit">FPY por mês · em paralelo</h3>
+          <div class="seg seg--sm" id="f-pz-gran" role="group" aria-label="Tempo">
+            <button type="button" data-g="mes">Mês</button>
+            <button type="button" data-g="wk">Semana</button>
+          </div>
+        </div>
+        <div class="evo-scroll" id="f-pz-scroll"><div class="chart chart--pz" id="f-c-pz"></div></div>
+        <div class="legend" id="f-pz-leg"></div>
+      </div>
+    </div>
+    <div class="matrix-wrap"><table class="mx mx--fpy" id="f-t-mx"></table></div>
+    <button type="button" class="more" data-fmore="mx" hidden=""></button>
+    <p class="note" id="f-mx-nota">Verde: mês melhor que o acumulado da linha · vermelho: pior. Na visão por estação, FPY da estação = 1 − defeitos da estação ÷ produção da família. Clique num mês para filtrar.</p>
+  </section>
+
+  <section class="sec" id="f-perdas">
+    <div class="sec-h">
+      <h2>Onde o yield se perde</h2>
+      <p id="f-perdas-resumo">—</p>
+    </div>
+    <div class="grid-2 grid-2--op">
+      <div class="panel">
+        <div class="panel-h"><h3>Pareto de defeitos</h3><span class="lbl">Clique para ver os registros do defeito</span></div>
+        <div class="crows crows--wide" id="f-c-pareto"></div>
+      </div>
+      <div class="panel panel--flex">
+        <div class="panel-h panel-h--tools">
+          <h3>Top 5 defeitos · índice no tempo</h3>
+          <div class="seg seg--sm" id="f-t5-gran" role="group" aria-label="Índice por">
+            <button type="button" data-g="wk" aria-pressed="true">Semana</button>
+            <button type="button" data-g="dia">Dia</button>
+          </div>
+        </div>
+        <div class="t5" id="f-c-top5"></div>
+        <p class="note">Índice = quantidade do defeito ÷ peças produzidas no período. Seta: últimos 4 períodos contra os 4 anteriores.</p>
+      </div>
+    </div>
+    <div class="grid-2 grid-2--op">
+      <div class="panel panel--flex">
+        <div class="panel-h panel-h--tools">
+          <h3>Top 5 modelos · índice de falha</h3>
+          <div class="seg seg--sm" id="f-m5-por" role="group" aria-label="Ordenar modelos por">
+            <button type="button" data-m="def" aria-pressed="true">Mais defeitos</button>
+            <button type="button" data-m="idx">Maior índice</button>
+          </div>
+        </div>
+        <div class="chart chart--m5" id="f-c-mod5"></div>
+        <div class="legend"><span><i class="sq st-R"></i>Índice de falha</span><span><i class="lg-line lg-good"></i>FPY do modelo</span></div>
+      </div>
+      <div class="panel">
+        <div class="panel-h"><h3>Perda por estação / processo</h3><span class="lbl">p.p. tirados do FPY da família</span></div>
+        <div class="crows" id="f-c-est"></div>
+      </div>
+    </div>
+    <div class="grid-2 grid-2--def" id="f-defeitos">
+      <div class="panel">
+        <div class="panel-h"><h3>Categorias de defeito</h3><span class="lbl">Clique para filtrar o painel</span></div>
+        <div class="crows crows--def" id="f-c-dcat"></div>
+        <p class="note">Categoria pela descrição do defeito. p.p. = quanto a categoria tira do FPY do filtro. A lista ao lado mostra os tipos da categoria escolhida.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-h panel-h--tools">
+          <h3 id="f-dtipo-tit">Tipos de defeito</h3>
+          <input type="search" class="search" id="f-s-dtipo" placeholder="Buscar tipo de defeito" aria-label="Buscar tipo de defeito">
+        </div>
+        <div class="crows crows--def" id="f-c-dtipo"></div>
+        <button type="button" class="more" data-fmore="dtipo" hidden=""></button>
+        <p class="note" id="f-dtipo-nota">Clique num tipo para filtrar o painel por ele; clique de novo para tirar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="f-turnos">
+    <div class="sec-h">
+      <h2>Linhas, turnos e local do defeito</h2>
+      <p id="f-turnos-resumo">—</p>
+    </div>
+    <div class="grid-2 grid-2--op">
+      <div class="panel">
+        <div class="panel-h panel-h--tools">
+          <h3>FPY por linha</h3>
+          <input type="search" class="search" id="f-s-linha" placeholder="Buscar linha" aria-label="Buscar linha">
+        </div>
+        <div class="tbl-wrap tbl-wrap--flat"><table class="tbl tbl--pn" id="f-t-lin"></table></div>
+        <button type="button" class="more" data-fmore="linhas" hidden=""></button>
+        <p class="note" id="f-lin-nota">Clique numa linha para filtrar o painel. Cor do FPY: comparado com a família principal da linha.</p>
+      </div>
+      <div class="stack">
+        <div class="panel">
+          <div class="panel-h panel-h--tools">
+            <h3 id="f-tn-tit">Turnos</h3>
+            <div class="seg seg--sm" id="f-tn-por" role="group" aria-label="Agrupar por">
+              <button type="button" data-t="tn" aria-pressed="true">Turno</button>
+              <button type="button" data-t="dow">Dia da semana</button>
+            </div>
+          </div>
+          <div class="crows" id="f-c-turnos"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-h"><h3>Local do defeito</h3><span class="lbl">Componente ou posição informada</span></div>
+          <div class="crows" id="f-c-loc"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="f-registros">
+    <div class="sec-h">
+      <h2>Registros de defeitos</h2>
+      <p>Escolha o mês (ou todos os meses), o dia e o tipo de defeito para ver cada defeito apontado. Os filtros do topo também valem aqui.</p>
+    </div>
+    <div class="reg-tools">
+      <div class="fgroup">
+        <label class="lbl" for="f-reg-mes">Mês</label>
+        <select id="f-reg-mes" class="sel sel--sm"></select>
+      </div>
+      <div class="fgroup">
+        <label class="lbl" for="f-reg-def">Tipo de defeito</label>
+        <select id="f-reg-def" class="sel sel--sm sel--cs" title="Só nesta lista de registros"></select>
+      </div>
+      <div class="fgroup fgroup--grow">
+        <label class="lbl" for="f-s-reg">Buscar</label>
+        <input type="search" class="search search--wide" id="f-s-reg" placeholder="Defeito, modelo, PN, estação, local, linha ou categoria">
+      </div>
+      <button type="button" class="btn ghost" id="f-reg-csv">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 19h14"></path></svg>Baixar CSV
+      </button>
+    </div>
+    <div class="days" id="f-reg-dias" role="group" aria-label="Dias do mês"></div>
+    <div class="day-panel">
+      <div class="day-sum" id="f-reg-resumo"></div>
+      <div class="panel day-chart">
+        <div class="panel-h"><h3 id="f-reg-graf-tit">FPY por dia</h3><span class="lbl" id="f-reg-graf-lbl">Barras: produzido · linha: FPY</span></div>
+        <div class="chart chart--day" id="f-c-dia"></div>
+      </div>
+    </div>
+    <div class="tbl-wrap"><table class="tbl tbl--reg" id="f-t-reg"></table></div>
+    <div class="pager">
+      <span class="pager-info" id="f-reg-info">—</span>
+      <div class="pager-ctrl">
+        <label class="lbl" for="f-reg-size">Por página</label>
+        <select id="f-reg-size" class="sel sel--xs"><option>25</option><option>50</option><option>100</option></select>
+        <button type="button" class="btn ghost" id="f-reg-prev">‹ Anterior</button>
+        <button type="button" class="btn ghost" id="f-reg-next">Próxima ›</button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">Fonte: <span id="f-foot-base">—</span> · First Pass Yield</div></footer>
+<input type="file" id="fy-arquivo" accept=".xlsm,.xlsx,.csv" multiple="" hidden="">
+</div>
+
+<script type="application/json" id="indicadores-locais">{{INDICADORES}}</script>
+<script type="application/json" id="exemplos-locais">{{EXEMPLOS}}</script>
+<script type="application/json" id="estado-painel">null</script>
+<script>
+{{D3}}</script>
+<script>
+{{JSZIP}}</script>
+<script>
+{{PQC}}</script>
+<script>
+{{FPY}}</script>
+<script>
+{{DADOS}}</script>
+<script>
+{{INTERFACE}}</script>
+</body></html>

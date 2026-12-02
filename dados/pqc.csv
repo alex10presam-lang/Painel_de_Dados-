@@ -1,0 +1,432 @@
+﻿Data;Código;Status;Tipo;Auditoria;Linha;Turno;Modelo;Auditor
+02/06/2026 07:00;EX-0001;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 01;Equipe 1
+02/06/2026 07:09;EX-0002;Aprovado;Start-Up de linha;Verificação 02;Linha 01;1º;Modelo 01;Equipe 2
+02/06/2026 07:18;EX-0003;Reprovado;ESD/EOS;Auditoria semanal;Linha 01;1º;Modelo 01;Equipe 3
+02/06/2026 07:27;EX-0004;Aprovado;Validação Raio X;Verificação 04;Linha 01;1º;Modelo 01;Equipe 1
+02/06/2026 07:36;EX-0005;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 01;Equipe 2
+04/06/2026 15:01;EX-0006;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 02;Equipe 2
+04/06/2026 15:10;EX-0007;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;2º;Modelo 02;Equipe 3
+04/06/2026 15:19;EX-0008;Aprovado;Validação Raio X;Verificação 03;Linha 02;2º;Modelo 02;Equipe 1
+04/06/2026 15:28;EX-0009;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;2º;Modelo 02;Equipe 2
+04/06/2026 15:37;EX-0010;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 02;Equipe 3
+04/06/2026 15:46;EX-0011;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;2º;Modelo 02;Equipe 1
+06/06/2026 23:02;EX-0012;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 03;Equipe 3
+06/06/2026 23:11;EX-0013;Aprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 03;Equipe 1
+06/06/2026 23:20;EX-0014;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;3º;Modelo 03;Equipe 2
+06/06/2026 23:29;EX-0015;Aprovado;Start-Up de linha;Verificação 04;Linha 03;3º;Modelo 03;Equipe 3
+06/06/2026 23:38;EX-0016;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 03;Equipe 1
+06/06/2026 23:47;EX-0017;Aprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 03;Equipe 2
+06/06/2026 23:56;EX-0018;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;3º;Modelo 03;Equipe 3
+08/06/2026 07:03;EX-0019;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 04;Equipe 1
+08/06/2026 07:12;EX-0020;Reprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 04;Equipe 2
+08/06/2026 07:21;EX-0021;Aprovado;Start-Up de linha;Verificação 03;Linha 04;1º;Modelo 04;Equipe 3
+08/06/2026 07:30;EX-0022;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;1º;Modelo 04;Equipe 1
+08/06/2026 07:39;EX-0023;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 04;Equipe 2
+08/06/2026 07:48;EX-0024;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 04;Equipe 3
+08/06/2026 07:57;EX-0025;Aprovado;Start-Up de linha;Verificação 03;Linha 04;1º;Modelo 04;Equipe 1
+08/06/2026 07:06;EX-0026;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;1º;Modelo 04;Equipe 2
+10/06/2026 15:04;EX-0027;Em andamento;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 05;Equipe 2
+10/06/2026 15:13;EX-0028;Aprovado;Start-Up de linha;Verificação 02;Linha 01;2º;Modelo 05;Equipe 3
+10/06/2026 15:22;EX-0029;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;2º;Modelo 05;Equipe 1
+10/06/2026 15:31;EX-0030;Aprovado;Validação Raio X;Verificação 04;Linha 01;2º;Modelo 05;Equipe 2
+12/06/2026 23:05;EX-0031;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 06;Equipe 3
+12/06/2026 23:14;EX-0032;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;3º;Modelo 06;Equipe 1
+12/06/2026 23:23;EX-0033;Aprovado;Validação Raio X;Verificação 03;Linha 02;3º;Modelo 06;Equipe 2
+12/06/2026 23:32;EX-0034;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;3º;Modelo 06;Equipe 3
+12/06/2026 23:41;EX-0035;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 06;Equipe 1
+14/06/2026 07:06;EX-0036;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 01;Equipe 1
+14/06/2026 07:15;EX-0037;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 01;Equipe 2
+14/06/2026 07:24;EX-0038;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;1º;Modelo 01;Equipe 3
+14/06/2026 07:33;EX-0039;Aprovado;Start-Up de linha;Verificação 04;Linha 03;1º;Modelo 01;Equipe 1
+14/06/2026 07:42;EX-0040;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 01;Equipe 2
+14/06/2026 07:51;EX-0041;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 01;Equipe 3
+16/06/2026 15:07;EX-0042;Aprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 02;Equipe 2
+16/06/2026 15:16;EX-0043;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 02;Equipe 3
+16/06/2026 15:25;EX-0044;Em andamento;Start-Up de linha;Verificação 03;Linha 04;2º;Modelo 02;Equipe 1
+16/06/2026 15:34;EX-0045;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;2º;Modelo 02;Equipe 2
+16/06/2026 15:43;EX-0046;Não finalizado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 02;Equipe 3
+16/06/2026 15:52;EX-0047;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 02;Equipe 1
+16/06/2026 15:01;EX-0048;Aprovado;Start-Up de linha;Verificação 03;Linha 04;2º;Modelo 02;Equipe 2
+18/06/2026 23:08;EX-0049;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 03;Equipe 3
+18/06/2026 23:17;EX-0050;Em andamento;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 03;Equipe 1
+18/06/2026 23:26;EX-0051;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;3º;Modelo 03;Equipe 2
+18/06/2026 23:35;EX-0052;Reprovado;Validação Raio X;Verificação 04;Linha 01;3º;Modelo 03;Equipe 3
+18/06/2026 23:44;EX-0053;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 03;Equipe 1
+18/06/2026 23:53;EX-0054;Aprovado;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 03;Equipe 2
+18/06/2026 23:02;EX-0055;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;3º;Modelo 03;Equipe 3
+18/06/2026 23:11;EX-0056;Aprovado;Validação Raio X;Verificação 04;Linha 01;3º;Modelo 03;Equipe 1
+20/06/2026 07:09;EX-0057;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 04;Equipe 1
+20/06/2026 07:18;EX-0058;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 04;Equipe 2
+20/06/2026 07:27;EX-0059;Aprovado;Validação Raio X;Verificação 03;Linha 02;1º;Modelo 04;Equipe 3
+20/06/2026 07:36;EX-0060;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;1º;Modelo 04;Equipe 1
+22/06/2026 15:10;EX-0061;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 05;Equipe 2
+22/06/2026 15:19;EX-0062;Aprovado;Validação Raio X;Verificação 02;Linha 03;2º;Modelo 05;Equipe 3
+22/06/2026 15:28;EX-0063;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;2º;Modelo 05;Equipe 1
+22/06/2026 15:37;EX-0064;Aprovado;Start-Up de linha;Verificação 04;Linha 03;2º;Modelo 05;Equipe 2
+22/06/2026 15:46;EX-0065;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 05;Equipe 3
+24/06/2026 23:11;EX-0066;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 06;Equipe 3
+24/06/2026 23:20;EX-0067;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 06;Equipe 1
+24/06/2026 23:29;EX-0068;Aprovado;Start-Up de linha;Verificação 03;Linha 04;3º;Modelo 06;Equipe 2
+24/06/2026 23:38;EX-0069;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;3º;Modelo 06;Equipe 3
+24/06/2026 23:47;EX-0070;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 06;Equipe 1
+24/06/2026 23:56;EX-0071;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 06;Equipe 2
+02/07/2026 15:00;EX-0072;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 01;Equipe 1
+02/07/2026 15:09;EX-0073;Aprovado;Start-Up de linha;Verificação 02;Linha 01;2º;Modelo 01;Equipe 2
+02/07/2026 15:18;EX-0074;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;2º;Modelo 01;Equipe 3
+02/07/2026 15:27;EX-0075;Aprovado;Validação Raio X;Verificação 04;Linha 01;2º;Modelo 01;Equipe 1
+02/07/2026 15:36;EX-0076;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 01;Equipe 2
+02/07/2026 15:45;EX-0077;Aprovado;Start-Up de linha;Verificação 02;Linha 01;2º;Modelo 01;Equipe 3
+04/07/2026 23:01;EX-0078;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 02;Equipe 2
+04/07/2026 23:10;EX-0079;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;3º;Modelo 02;Equipe 3
+04/07/2026 23:19;EX-0080;Aprovado;Validação Raio X;Verificação 03;Linha 02;3º;Modelo 02;Equipe 1
+04/07/2026 23:28;EX-0081;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;3º;Modelo 02;Equipe 2
+04/07/2026 23:37;EX-0082;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 02;Equipe 3
+04/07/2026 23:46;EX-0083;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;3º;Modelo 02;Equipe 1
+04/07/2026 23:55;EX-0084;Aprovado;Validação Raio X;Verificação 03;Linha 02;3º;Modelo 02;Equipe 2
+06/07/2026 07:02;EX-0085;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 03;Equipe 3
+06/07/2026 07:11;EX-0086;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 03;Equipe 1
+06/07/2026 07:20;EX-0087;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;1º;Modelo 03;Equipe 2
+06/07/2026 07:29;EX-0088;Aprovado;Start-Up de linha;Verificação 04;Linha 03;1º;Modelo 03;Equipe 3
+06/07/2026 07:38;EX-0089;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 03;Equipe 1
+06/07/2026 07:47;EX-0090;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 03;Equipe 2
+06/07/2026 07:56;EX-0091;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;1º;Modelo 03;Equipe 3
+06/07/2026 07:05;EX-0092;Aprovado;Start-Up de linha;Verificação 04;Linha 03;1º;Modelo 03;Equipe 1
+08/07/2026 15:03;EX-0093;Aprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 04;Equipe 1
+08/07/2026 15:12;EX-0094;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 04;Equipe 2
+08/07/2026 15:21;EX-0095;Aprovado;Start-Up de linha;Verificação 03;Linha 04;2º;Modelo 04;Equipe 3
+08/07/2026 15:30;EX-0096;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;2º;Modelo 04;Equipe 1
+10/07/2026 23:04;EX-0097;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 05;Equipe 2
+10/07/2026 23:13;EX-0098;Reprovado;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 05;Equipe 3
+10/07/2026 23:22;EX-0099;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;3º;Modelo 05;Equipe 1
+10/07/2026 23:31;EX-0100;Aprovado;Validação Raio X;Verificação 04;Linha 01;3º;Modelo 05;Equipe 2
+10/07/2026 23:40;EX-0101;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 05;Equipe 3
+12/07/2026 07:05;EX-0102;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 06;Equipe 3
+12/07/2026 07:14;EX-0103;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 06;Equipe 1
+12/07/2026 07:23;EX-0104;Aprovado;Validação Raio X;Verificação 03;Linha 02;1º;Modelo 06;Equipe 2
+12/07/2026 07:32;EX-0105;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;1º;Modelo 06;Equipe 3
+12/07/2026 07:41;EX-0106;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 06;Equipe 1
+12/07/2026 07:50;EX-0107;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 06;Equipe 2
+14/07/2026 15:06;EX-0108;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 01;Equipe 1
+14/07/2026 15:15;EX-0109;Aprovado;Validação Raio X;Verificação 02;Linha 03;2º;Modelo 01;Equipe 2
+14/07/2026 15:24;EX-0110;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;2º;Modelo 01;Equipe 3
+14/07/2026 15:33;EX-0111;Aprovado;Start-Up de linha;Verificação 04;Linha 03;2º;Modelo 01;Equipe 1
+14/07/2026 15:42;EX-0112;Em andamento;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 01;Equipe 2
+14/07/2026 15:51;EX-0113;Aprovado;Validação Raio X;Verificação 02;Linha 03;2º;Modelo 01;Equipe 3
+14/07/2026 15:00;EX-0114;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;2º;Modelo 01;Equipe 1
+16/07/2026 23:07;EX-0115;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 02;Equipe 2
+16/07/2026 23:16;EX-0116;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 02;Equipe 3
+16/07/2026 23:25;EX-0117;Aprovado;Start-Up de linha;Verificação 03;Linha 04;3º;Modelo 02;Equipe 1
+16/07/2026 23:34;EX-0118;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;3º;Modelo 02;Equipe 2
+16/07/2026 23:43;EX-0119;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 02;Equipe 3
+16/07/2026 23:52;EX-0120;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 02;Equipe 1
+16/07/2026 23:01;EX-0121;Aprovado;Start-Up de linha;Verificação 03;Linha 04;3º;Modelo 02;Equipe 2
+16/07/2026 23:10;EX-0122;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;3º;Modelo 02;Equipe 3
+18/07/2026 07:08;EX-0123;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 03;Equipe 3
+18/07/2026 07:17;EX-0124;Aprovado;Start-Up de linha;Verificação 02;Linha 01;1º;Modelo 03;Equipe 1
+18/07/2026 07:26;EX-0125;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;1º;Modelo 03;Equipe 2
+18/07/2026 07:35;EX-0126;Reprovado;Validação Raio X;Verificação 04;Linha 01;1º;Modelo 03;Equipe 3
+20/07/2026 15:09;EX-0127;Em andamento;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 04;Equipe 1
+20/07/2026 15:18;EX-0128;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;2º;Modelo 04;Equipe 2
+20/07/2026 15:27;EX-0129;Aprovado;Validação Raio X;Verificação 03;Linha 02;2º;Modelo 04;Equipe 3
+20/07/2026 15:36;EX-0130;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;2º;Modelo 04;Equipe 1
+20/07/2026 15:45;EX-0131;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 04;Equipe 2
+22/07/2026 23:10;EX-0132;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 05;Equipe 2
+22/07/2026 23:19;EX-0133;Aprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 05;Equipe 3
+22/07/2026 23:28;EX-0134;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;3º;Modelo 05;Equipe 1
+22/07/2026 23:37;EX-0135;Aprovado;Start-Up de linha;Verificação 04;Linha 03;3º;Modelo 05;Equipe 2
+22/07/2026 23:46;EX-0136;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 05;Equipe 3
+22/07/2026 23:55;EX-0137;Aprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 05;Equipe 1
+24/07/2026 07:11;EX-0138;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 06;Equipe 3
+24/07/2026 07:20;EX-0139;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 06;Equipe 1
+24/07/2026 07:29;EX-0140;Aprovado;Start-Up de linha;Verificação 03;Linha 04;1º;Modelo 06;Equipe 2
+24/07/2026 07:38;EX-0141;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;1º;Modelo 06;Equipe 3
+24/07/2026 07:47;EX-0142;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 06;Equipe 1
+24/07/2026 07:56;EX-0143;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 06;Equipe 2
+24/07/2026 07:05;EX-0144;Aprovado;Start-Up de linha;Verificação 03;Linha 04;1º;Modelo 06;Equipe 3
+02/08/2026 23:00;EX-0145;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 01;Equipe 1
+02/08/2026 23:09;EX-0146;Aprovado;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 01;Equipe 2
+02/08/2026 23:18;EX-0147;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;3º;Modelo 01;Equipe 3
+02/08/2026 23:27;EX-0148;Aprovado;Validação Raio X;Verificação 04;Linha 01;3º;Modelo 01;Equipe 1
+02/08/2026 23:36;EX-0149;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 01;Equipe 2
+02/08/2026 23:45;EX-0150;Aprovado;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 01;Equipe 3
+02/08/2026 23:54;EX-0151;Em andamento;ESD/EOS;Auditoria semanal;Linha 01;3º;Modelo 01;Equipe 1
+04/08/2026 07:01;EX-0152;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 02;Equipe 2
+04/08/2026 07:10;EX-0153;Reprovado;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 02;Equipe 3
+04/08/2026 07:19;EX-0154;Aprovado;Validação Raio X;Verificação 03;Linha 02;1º;Modelo 02;Equipe 1
+04/08/2026 07:28;EX-0155;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;1º;Modelo 02;Equipe 2
+04/08/2026 07:37;EX-0156;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 02;Equipe 3
+04/08/2026 07:46;EX-0157;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 02;Equipe 1
+04/08/2026 07:55;EX-0158;Aprovado;Validação Raio X;Verificação 03;Linha 02;1º;Modelo 02;Equipe 2
+04/08/2026 07:04;EX-0159;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;1º;Modelo 02;Equipe 3
+06/08/2026 15:02;EX-0160;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 03;Equipe 3
+06/08/2026 15:11;EX-0161;Não finalizado;Validação Raio X;Verificação 02;Linha 03;2º;Modelo 03;Equipe 1
+06/08/2026 15:20;EX-0162;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;2º;Modelo 03;Equipe 2
+06/08/2026 15:29;EX-0163;Aprovado;Start-Up de linha;Verificação 04;Linha 03;2º;Modelo 03;Equipe 3
+08/08/2026 23:03;EX-0164;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 04;Equipe 1
+08/08/2026 23:12;EX-0165;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 04;Equipe 2
+08/08/2026 23:21;EX-0166;Reprovado;Start-Up de linha;Verificação 03;Linha 04;3º;Modelo 04;Equipe 3
+08/08/2026 23:30;EX-0167;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;3º;Modelo 04;Equipe 1
+08/08/2026 23:39;EX-0168;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 04;Equipe 2
+10/08/2026 07:04;EX-0169;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 05;Equipe 2
+10/08/2026 07:13;EX-0170;Aprovado;Start-Up de linha;Verificação 02;Linha 01;1º;Modelo 05;Equipe 3
+10/08/2026 07:22;EX-0171;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;1º;Modelo 05;Equipe 1
+10/08/2026 07:31;EX-0172;Aprovado;Validação Raio X;Verificação 04;Linha 01;1º;Modelo 05;Equipe 2
+10/08/2026 07:40;EX-0173;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 05;Equipe 3
+10/08/2026 07:49;EX-0174;Reprovado;Start-Up de linha;Verificação 02;Linha 01;1º;Modelo 05;Equipe 1
+12/08/2026 15:05;EX-0175;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 06;Equipe 3
+12/08/2026 15:14;EX-0176;Reprovado;ESD/EOS;Auditoria semanal;Linha 02;2º;Modelo 06;Equipe 1
+12/08/2026 15:23;EX-0177;Aprovado;Validação Raio X;Verificação 03;Linha 02;2º;Modelo 06;Equipe 2
+12/08/2026 15:32;EX-0178;Reprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;2º;Modelo 06;Equipe 3
+12/08/2026 15:41;EX-0179;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 06;Equipe 1
+12/08/2026 15:50;EX-0180;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;2º;Modelo 06;Equipe 2
+12/08/2026 15:59;EX-0181;Aprovado;Validação Raio X;Verificação 03;Linha 02;2º;Modelo 06;Equipe 3
+14/08/2026 23:06;EX-0182;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 01;Equipe 1
+14/08/2026 23:15;EX-0183;Reprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 01;Equipe 2
+14/08/2026 23:24;EX-0184;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;3º;Modelo 01;Equipe 3
+14/08/2026 23:33;EX-0185;Aprovado;Start-Up de linha;Verificação 04;Linha 03;3º;Modelo 01;Equipe 1
+14/08/2026 23:42;EX-0186;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 01;Equipe 2
+14/08/2026 23:51;EX-0187;Aprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 01;Equipe 3
+14/08/2026 23:00;EX-0188;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;3º;Modelo 01;Equipe 1
+14/08/2026 23:09;EX-0189;Aprovado;Start-Up de linha;Verificação 04;Linha 03;3º;Modelo 01;Equipe 2
+16/08/2026 07:07;EX-0190;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 02;Equipe 2
+16/08/2026 07:16;EX-0191;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 02;Equipe 3
+16/08/2026 07:25;EX-0192;Aprovado;Start-Up de linha;Verificação 03;Linha 04;1º;Modelo 02;Equipe 1
+16/08/2026 07:34;EX-0193;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;1º;Modelo 02;Equipe 2
+18/08/2026 15:08;EX-0194;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 03;Equipe 3
+18/08/2026 15:17;EX-0195;Aprovado;Start-Up de linha;Verificação 02;Linha 01;2º;Modelo 03;Equipe 1
+18/08/2026 15:26;EX-0196;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;2º;Modelo 03;Equipe 2
+18/08/2026 15:35;EX-0197;Aprovado;Validação Raio X;Verificação 04;Linha 01;2º;Modelo 03;Equipe 3
+18/08/2026 15:44;EX-0198;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 03;Equipe 1
+20/08/2026 23:09;EX-0199;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 04;Equipe 1
+20/08/2026 23:18;EX-0200;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;3º;Modelo 04;Equipe 2
+20/08/2026 23:27;EX-0201;Reprovado;Validação Raio X;Verificação 03;Linha 02;3º;Modelo 04;Equipe 3
+20/08/2026 23:36;EX-0202;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;3º;Modelo 04;Equipe 1
+20/08/2026 23:45;EX-0203;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 04;Equipe 2
+20/08/2026 23:54;EX-0204;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;3º;Modelo 04;Equipe 3
+22/08/2026 07:10;EX-0205;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 05;Equipe 2
+22/08/2026 07:19;EX-0206;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 05;Equipe 3
+22/08/2026 07:28;EX-0207;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;1º;Modelo 05;Equipe 1
+22/08/2026 07:37;EX-0208;Aprovado;Start-Up de linha;Verificação 04;Linha 03;1º;Modelo 05;Equipe 2
+22/08/2026 07:46;EX-0209;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 05;Equipe 3
+22/08/2026 07:55;EX-0210;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 05;Equipe 1
+22/08/2026 07:04;EX-0211;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;1º;Modelo 05;Equipe 2
+24/08/2026 15:11;EX-0212;Aprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 06;Equipe 3
+24/08/2026 15:20;EX-0213;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 06;Equipe 1
+24/08/2026 15:29;EX-0214;Reprovado;Start-Up de linha;Verificação 03;Linha 04;2º;Modelo 06;Equipe 2
+24/08/2026 15:38;EX-0215;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;2º;Modelo 06;Equipe 3
+24/08/2026 15:47;EX-0216;Reprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 06;Equipe 1
+24/08/2026 15:56;EX-0217;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 06;Equipe 2
+24/08/2026 15:05;EX-0218;Aprovado;Start-Up de linha;Verificação 03;Linha 04;2º;Modelo 06;Equipe 3
+24/08/2026 15:14;EX-0219;Reprovado;ESD/EOS;Auditoria semanal;Linha 04;2º;Modelo 06;Equipe 1
+02/09/2026 07:00;EX-0220;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 01;Equipe 1
+02/09/2026 07:09;EX-0221;Aprovado;Start-Up de linha;Verificação 02;Linha 01;1º;Modelo 01;Equipe 2
+02/09/2026 07:18;EX-0222;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;1º;Modelo 01;Equipe 3
+02/09/2026 07:27;EX-0223;Aprovado;Validação Raio X;Verificação 04;Linha 01;1º;Modelo 01;Equipe 1
+02/09/2026 07:36;EX-0224;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 01;Equipe 2
+02/09/2026 07:45;EX-0225;Aprovado;Start-Up de linha;Verificação 02;Linha 01;1º;Modelo 01;Equipe 3
+02/09/2026 07:54;EX-0226;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;1º;Modelo 01;Equipe 1
+02/09/2026 07:03;EX-0227;Aprovado;Validação Raio X;Verificação 04;Linha 01;1º;Modelo 01;Equipe 2
+04/09/2026 15:01;EX-0228;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 02;Equipe 2
+04/09/2026 15:10;EX-0229;Não finalizado;ESD/EOS;Auditoria semanal;Linha 02;2º;Modelo 02;Equipe 3
+04/09/2026 15:19;EX-0230;Aprovado;Validação Raio X;Verificação 03;Linha 02;2º;Modelo 02;Equipe 1
+04/09/2026 15:28;EX-0231;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;2º;Modelo 02;Equipe 2
+06/09/2026 23:02;EX-0232;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 03;Equipe 3
+06/09/2026 23:11;EX-0233;Aprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 03;Equipe 1
+06/09/2026 23:20;EX-0234;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;3º;Modelo 03;Equipe 2
+06/09/2026 23:29;EX-0235;Aprovado;Start-Up de linha;Verificação 04;Linha 03;3º;Modelo 03;Equipe 3
+06/09/2026 23:38;EX-0236;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 03;Equipe 1
+08/09/2026 07:03;EX-0237;Em andamento;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 04;Equipe 1
+08/09/2026 07:12;EX-0238;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 04;Equipe 2
+08/09/2026 07:21;EX-0239;Aprovado;Start-Up de linha;Verificação 03;Linha 04;1º;Modelo 04;Equipe 3
+08/09/2026 07:30;EX-0240;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;1º;Modelo 04;Equipe 1
+08/09/2026 07:39;EX-0241;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 04;Equipe 2
+08/09/2026 07:48;EX-0242;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 04;Equipe 3
+10/09/2026 15:04;EX-0243;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 05;Equipe 2
+10/09/2026 15:13;EX-0244;Aprovado;Start-Up de linha;Verificação 02;Linha 01;2º;Modelo 05;Equipe 3
+10/09/2026 15:22;EX-0245;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;2º;Modelo 05;Equipe 1
+10/09/2026 15:31;EX-0246;Aprovado;Validação Raio X;Verificação 04;Linha 01;2º;Modelo 05;Equipe 2
+10/09/2026 15:40;EX-0247;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 05;Equipe 3
+10/09/2026 15:49;EX-0248;Aprovado;Start-Up de linha;Verificação 02;Linha 01;2º;Modelo 05;Equipe 1
+10/09/2026 15:58;EX-0249;Reprovado;ESD/EOS;Auditoria semanal;Linha 01;2º;Modelo 05;Equipe 2
+12/09/2026 23:05;EX-0250;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 06;Equipe 3
+12/09/2026 23:14;EX-0251;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;3º;Modelo 06;Equipe 1
+12/09/2026 23:23;EX-0252;Aprovado;Validação Raio X;Verificação 03;Linha 02;3º;Modelo 06;Equipe 2
+12/09/2026 23:32;EX-0253;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;3º;Modelo 06;Equipe 3
+12/09/2026 23:41;EX-0254;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 06;Equipe 1
+12/09/2026 23:50;EX-0255;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;3º;Modelo 06;Equipe 2
+12/09/2026 23:59;EX-0256;Aprovado;Validação Raio X;Verificação 03;Linha 02;3º;Modelo 06;Equipe 3
+12/09/2026 23:08;EX-0257;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;3º;Modelo 06;Equipe 1
+14/09/2026 07:06;EX-0258;Reprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 01;Equipe 1
+14/09/2026 07:15;EX-0259;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 01;Equipe 2
+14/09/2026 07:24;EX-0260;Reprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;1º;Modelo 01;Equipe 3
+14/09/2026 07:33;EX-0261;Aprovado;Start-Up de linha;Verificação 04;Linha 03;1º;Modelo 01;Equipe 1
+16/09/2026 15:07;EX-0262;Aprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 02;Equipe 2
+16/09/2026 15:16;EX-0263;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 02;Equipe 3
+16/09/2026 15:25;EX-0264;Aprovado;Start-Up de linha;Verificação 03;Linha 04;2º;Modelo 02;Equipe 1
+16/09/2026 15:34;EX-0265;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;2º;Modelo 02;Equipe 2
+16/09/2026 15:43;EX-0266;Aprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 02;Equipe 3
+18/09/2026 23:08;EX-0267;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 03;Equipe 3
+18/09/2026 23:17;EX-0268;Aprovado;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 03;Equipe 1
+18/09/2026 23:26;EX-0269;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;3º;Modelo 03;Equipe 2
+18/09/2026 23:35;EX-0270;Aprovado;Validação Raio X;Verificação 04;Linha 01;3º;Modelo 03;Equipe 3
+18/09/2026 23:44;EX-0271;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 03;Equipe 1
+18/09/2026 23:53;EX-0272;Aprovado;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 03;Equipe 2
+20/09/2026 07:09;EX-0273;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 04;Equipe 1
+20/09/2026 07:18;EX-0274;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 04;Equipe 2
+20/09/2026 07:27;EX-0275;Aprovado;Validação Raio X;Verificação 03;Linha 02;1º;Modelo 04;Equipe 3
+20/09/2026 07:36;EX-0276;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;1º;Modelo 04;Equipe 1
+20/09/2026 07:45;EX-0277;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 04;Equipe 2
+20/09/2026 07:54;EX-0278;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 04;Equipe 3
+20/09/2026 07:03;EX-0279;Aprovado;Validação Raio X;Verificação 03;Linha 02;1º;Modelo 04;Equipe 1
+22/09/2026 15:10;EX-0280;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 05;Equipe 2
+22/09/2026 15:19;EX-0281;Aprovado;Validação Raio X;Verificação 02;Linha 03;2º;Modelo 05;Equipe 3
+22/09/2026 15:28;EX-0282;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;2º;Modelo 05;Equipe 1
+22/09/2026 15:37;EX-0283;Aprovado;Start-Up de linha;Verificação 04;Linha 03;2º;Modelo 05;Equipe 2
+22/09/2026 15:46;EX-0284;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 05;Equipe 3
+22/09/2026 15:55;EX-0285;Aprovado;Validação Raio X;Verificação 02;Linha 03;2º;Modelo 05;Equipe 1
+22/09/2026 15:04;EX-0286;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;2º;Modelo 05;Equipe 2
+22/09/2026 15:13;EX-0287;Aprovado;Start-Up de linha;Verificação 04;Linha 03;2º;Modelo 05;Equipe 3
+24/09/2026 23:11;EX-0288;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 06;Equipe 3
+24/09/2026 23:20;EX-0289;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 06;Equipe 1
+24/09/2026 23:29;EX-0290;Aprovado;Start-Up de linha;Verificação 03;Linha 04;3º;Modelo 06;Equipe 2
+24/09/2026 23:38;EX-0291;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;3º;Modelo 06;Equipe 3
+02/10/2026 15:00;EX-0292;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 01;Equipe 1
+02/10/2026 15:09;EX-0293;Aprovado;Start-Up de linha;Verificação 02;Linha 01;2º;Modelo 01;Equipe 2
+02/10/2026 15:18;EX-0294;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;2º;Modelo 01;Equipe 3
+02/10/2026 15:27;EX-0295;Aprovado;Validação Raio X;Verificação 04;Linha 01;2º;Modelo 01;Equipe 1
+04/10/2026 23:01;EX-0296;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 02;Equipe 2
+04/10/2026 23:10;EX-0297;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;3º;Modelo 02;Equipe 3
+04/10/2026 23:19;EX-0298;Aprovado;Validação Raio X;Verificação 03;Linha 02;3º;Modelo 02;Equipe 1
+04/10/2026 23:28;EX-0299;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;3º;Modelo 02;Equipe 2
+04/10/2026 23:37;EX-0300;Aprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 02;Equipe 3
+06/10/2026 07:02;EX-0301;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 03;Equipe 3
+06/10/2026 07:11;EX-0302;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 03;Equipe 1
+06/10/2026 07:20;EX-0303;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;1º;Modelo 03;Equipe 2
+06/10/2026 07:29;EX-0304;Aprovado;Start-Up de linha;Verificação 04;Linha 03;1º;Modelo 03;Equipe 3
+06/10/2026 07:38;EX-0305;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 03;Equipe 1
+06/10/2026 07:47;EX-0306;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 03;Equipe 2
+08/10/2026 15:03;EX-0307;Aprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 04;Equipe 1
+08/10/2026 15:12;EX-0308;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 04;Equipe 2
+08/10/2026 15:21;EX-0309;Aprovado;Start-Up de linha;Verificação 03;Linha 04;2º;Modelo 04;Equipe 3
+08/10/2026 15:30;EX-0310;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;2º;Modelo 04;Equipe 1
+08/10/2026 15:39;EX-0311;Aprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 04;Equipe 2
+08/10/2026 15:48;EX-0312;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 04;Equipe 3
+08/10/2026 15:57;EX-0313;Aprovado;Start-Up de linha;Verificação 03;Linha 04;2º;Modelo 04;Equipe 1
+10/10/2026 23:04;EX-0314;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 05;Equipe 2
+10/10/2026 23:13;EX-0315;Aprovado;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 05;Equipe 3
+10/10/2026 23:22;EX-0316;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;3º;Modelo 05;Equipe 1
+10/10/2026 23:31;EX-0317;Aprovado;Validação Raio X;Verificação 04;Linha 01;3º;Modelo 05;Equipe 2
+10/10/2026 23:40;EX-0318;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 05;Equipe 3
+10/10/2026 23:49;EX-0319;Aprovado;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 05;Equipe 1
+10/10/2026 23:58;EX-0320;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;3º;Modelo 05;Equipe 2
+10/10/2026 23:07;EX-0321;Aprovado;Validação Raio X;Verificação 04;Linha 01;3º;Modelo 05;Equipe 3
+12/10/2026 07:05;EX-0322;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 06;Equipe 3
+12/10/2026 07:14;EX-0323;Aguardando atribuição;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 06;Equipe 1
+12/10/2026 07:23;EX-0324;Aprovado;Validação Raio X;Verificação 03;Linha 02;1º;Modelo 06;Equipe 2
+12/10/2026 07:32;EX-0325;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;1º;Modelo 06;Equipe 3
+14/10/2026 15:06;EX-0326;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 01;Equipe 1
+14/10/2026 15:15;EX-0327;Aprovado;Validação Raio X;Verificação 02;Linha 03;2º;Modelo 01;Equipe 2
+14/10/2026 15:24;EX-0328;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;2º;Modelo 01;Equipe 3
+14/10/2026 15:33;EX-0329;Aprovado;Start-Up de linha;Verificação 04;Linha 03;2º;Modelo 01;Equipe 1
+14/10/2026 15:42;EX-0330;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 01;Equipe 2
+16/10/2026 23:07;EX-0331;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 02;Equipe 2
+16/10/2026 23:16;EX-0332;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 02;Equipe 3
+16/10/2026 23:25;EX-0333;Aprovado;Start-Up de linha;Verificação 03;Linha 04;3º;Modelo 02;Equipe 1
+16/10/2026 23:34;EX-0334;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;3º;Modelo 02;Equipe 2
+16/10/2026 23:43;EX-0335;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 02;Equipe 3
+16/10/2026 23:52;EX-0336;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 02;Equipe 1
+18/10/2026 07:08;EX-0337;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 03;Equipe 3
+18/10/2026 07:17;EX-0338;Aprovado;Start-Up de linha;Verificação 02;Linha 01;1º;Modelo 03;Equipe 1
+18/10/2026 07:26;EX-0339;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;1º;Modelo 03;Equipe 2
+18/10/2026 07:35;EX-0340;Aprovado;Validação Raio X;Verificação 04;Linha 01;1º;Modelo 03;Equipe 3
+18/10/2026 07:44;EX-0341;Não finalizado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 03;Equipe 1
+18/10/2026 07:53;EX-0342;Aprovado;Start-Up de linha;Verificação 02;Linha 01;1º;Modelo 03;Equipe 2
+18/10/2026 07:02;EX-0343;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;1º;Modelo 03;Equipe 3
+20/10/2026 15:09;EX-0344;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 04;Equipe 1
+20/10/2026 15:18;EX-0345;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;2º;Modelo 04;Equipe 2
+20/10/2026 15:27;EX-0346;Aprovado;Validação Raio X;Verificação 03;Linha 02;2º;Modelo 04;Equipe 3
+20/10/2026 15:36;EX-0347;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;2º;Modelo 04;Equipe 1
+20/10/2026 15:45;EX-0348;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 04;Equipe 2
+20/10/2026 15:54;EX-0349;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;2º;Modelo 04;Equipe 3
+20/10/2026 15:03;EX-0350;Aprovado;Validação Raio X;Verificação 03;Linha 02;2º;Modelo 04;Equipe 1
+20/10/2026 15:12;EX-0351;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;2º;Modelo 04;Equipe 2
+22/10/2026 23:10;EX-0352;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 05;Equipe 2
+22/10/2026 23:19;EX-0353;Aprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 05;Equipe 3
+22/10/2026 23:28;EX-0354;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;3º;Modelo 05;Equipe 1
+22/10/2026 23:37;EX-0355;Aprovado;Start-Up de linha;Verificação 04;Linha 03;3º;Modelo 05;Equipe 2
+24/10/2026 07:11;EX-0356;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 06;Equipe 3
+24/10/2026 07:20;EX-0357;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 06;Equipe 1
+24/10/2026 07:29;EX-0358;Aprovado;Start-Up de linha;Verificação 03;Linha 04;1º;Modelo 06;Equipe 2
+24/10/2026 07:38;EX-0359;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;1º;Modelo 06;Equipe 3
+24/10/2026 07:47;EX-0360;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 06;Equipe 1
+02/11/2026 23:00;EX-0361;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 01;Equipe 1
+02/11/2026 23:09;EX-0362;Aprovado;Start-Up de linha;Verificação 02;Linha 01;3º;Modelo 01;Equipe 2
+02/11/2026 23:18;EX-0363;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;3º;Modelo 01;Equipe 3
+02/11/2026 23:27;EX-0364;Aprovado;Validação Raio X;Verificação 04;Linha 01;3º;Modelo 01;Equipe 1
+02/11/2026 23:36;EX-0365;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;3º;Modelo 01;Equipe 2
+04/11/2026 07:01;EX-0366;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 02;Equipe 2
+04/11/2026 07:10;EX-0367;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 02;Equipe 3
+04/11/2026 07:19;EX-0368;Aprovado;Validação Raio X;Verificação 03;Linha 02;1º;Modelo 02;Equipe 1
+04/11/2026 07:28;EX-0369;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;1º;Modelo 02;Equipe 2
+04/11/2026 07:37;EX-0370;Aprovado;Start-Up de linha;Verificação 01;Linha 02;1º;Modelo 02;Equipe 3
+04/11/2026 07:46;EX-0371;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;1º;Modelo 02;Equipe 1
+06/11/2026 15:02;EX-0372;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 03;Equipe 3
+06/11/2026 15:11;EX-0373;Aprovado;Validação Raio X;Verificação 02;Linha 03;2º;Modelo 03;Equipe 1
+06/11/2026 15:20;EX-0374;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;2º;Modelo 03;Equipe 2
+06/11/2026 15:29;EX-0375;Aprovado;Start-Up de linha;Verificação 04;Linha 03;2º;Modelo 03;Equipe 3
+06/11/2026 15:38;EX-0376;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;2º;Modelo 03;Equipe 1
+06/11/2026 15:47;EX-0377;Aprovado;Validação Raio X;Verificação 02;Linha 03;2º;Modelo 03;Equipe 2
+06/11/2026 15:56;EX-0378;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;2º;Modelo 03;Equipe 3
+08/11/2026 23:03;EX-0379;Aprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 04;Equipe 1
+08/11/2026 23:12;EX-0380;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 04;Equipe 2
+08/11/2026 23:21;EX-0381;Aprovado;Start-Up de linha;Verificação 03;Linha 04;3º;Modelo 04;Equipe 3
+08/11/2026 23:30;EX-0382;Aguardando atribuição;ESD/EOS;Auditoria semanal;Linha 04;3º;Modelo 04;Equipe 1
+08/11/2026 23:39;EX-0383;Reprovado;Validação Raio X;Verificação 01;Linha 04;3º;Modelo 04;Equipe 2
+08/11/2026 23:48;EX-0384;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;3º;Modelo 04;Equipe 3
+08/11/2026 23:57;EX-0385;Aprovado;Start-Up de linha;Verificação 03;Linha 04;3º;Modelo 04;Equipe 1
+08/11/2026 23:06;EX-0386;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;3º;Modelo 04;Equipe 2
+10/11/2026 07:04;EX-0387;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;1º;Modelo 05;Equipe 2
+10/11/2026 07:13;EX-0388;Aprovado;Start-Up de linha;Verificação 02;Linha 01;1º;Modelo 05;Equipe 3
+10/11/2026 07:22;EX-0389;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;1º;Modelo 05;Equipe 1
+10/11/2026 07:31;EX-0390;Aprovado;Validação Raio X;Verificação 04;Linha 01;1º;Modelo 05;Equipe 2
+12/11/2026 15:05;EX-0391;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 06;Equipe 3
+12/11/2026 15:14;EX-0392;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;2º;Modelo 06;Equipe 1
+12/11/2026 15:23;EX-0393;Aprovado;Validação Raio X;Verificação 03;Linha 02;2º;Modelo 06;Equipe 2
+12/11/2026 15:32;EX-0394;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;2º;Modelo 06;Equipe 3
+12/11/2026 15:41;EX-0395;Aprovado;Start-Up de linha;Verificação 01;Linha 02;2º;Modelo 06;Equipe 1
+14/11/2026 23:06;EX-0396;Não finalizado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 01;Equipe 1
+14/11/2026 23:15;EX-0397;Aprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 01;Equipe 2
+14/11/2026 23:24;EX-0398;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;3º;Modelo 01;Equipe 3
+14/11/2026 23:33;EX-0399;Aprovado;Start-Up de linha;Verificação 04;Linha 03;3º;Modelo 01;Equipe 1
+14/11/2026 23:42;EX-0400;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;3º;Modelo 01;Equipe 2
+14/11/2026 23:51;EX-0401;Aprovado;Validação Raio X;Verificação 02;Linha 03;3º;Modelo 01;Equipe 3
+16/11/2026 07:07;EX-0402;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 02;Equipe 2
+16/11/2026 07:16;EX-0403;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 02;Equipe 3
+16/11/2026 07:25;EX-0404;Aprovado;Start-Up de linha;Verificação 03;Linha 04;1º;Modelo 02;Equipe 1
+16/11/2026 07:34;EX-0405;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;1º;Modelo 02;Equipe 2
+16/11/2026 07:43;EX-0406;Aprovado;Validação Raio X;Verificação 01;Linha 04;1º;Modelo 02;Equipe 3
+16/11/2026 07:52;EX-0407;Reprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;1º;Modelo 02;Equipe 1
+16/11/2026 07:01;EX-0408;Não finalizado;Start-Up de linha;Verificação 03;Linha 04;1º;Modelo 02;Equipe 2
+18/11/2026 15:08;EX-0409;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 03;Equipe 3
+18/11/2026 15:17;EX-0410;Aprovado;Start-Up de linha;Verificação 02;Linha 01;2º;Modelo 03;Equipe 1
+18/11/2026 15:26;EX-0411;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;2º;Modelo 03;Equipe 2
+18/11/2026 15:35;EX-0412;Aprovado;Validação Raio X;Verificação 04;Linha 01;2º;Modelo 03;Equipe 3
+18/11/2026 15:44;EX-0413;Aprovado;PQC - Inspeção Intermediaria;Verificação 01;Linha 01;2º;Modelo 03;Equipe 1
+18/11/2026 15:53;EX-0414;Aprovado;Start-Up de linha;Verificação 02;Linha 01;2º;Modelo 03;Equipe 2
+18/11/2026 15:02;EX-0415;Aprovado;ESD/EOS;Auditoria semanal;Linha 01;2º;Modelo 03;Equipe 3
+18/11/2026 15:11;EX-0416;Aprovado;Validação Raio X;Verificação 04;Linha 01;2º;Modelo 03;Equipe 1
+20/11/2026 23:09;EX-0417;Reprovado;Start-Up de linha;Verificação 01;Linha 02;3º;Modelo 04;Equipe 1
+20/11/2026 23:18;EX-0418;Aprovado;ESD/EOS;Auditoria semanal;Linha 02;3º;Modelo 04;Equipe 2
+20/11/2026 23:27;EX-0419;Aprovado;Validação Raio X;Verificação 03;Linha 02;3º;Modelo 04;Equipe 3
+20/11/2026 23:36;EX-0420;Aprovado;PQC - Inspeção Intermediaria;Verificação 04;Linha 02;3º;Modelo 04;Equipe 1
+22/11/2026 07:10;EX-0421;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 05;Equipe 2
+22/11/2026 07:19;EX-0422;Aprovado;Validação Raio X;Verificação 02;Linha 03;1º;Modelo 05;Equipe 3
+22/11/2026 07:28;EX-0423;Aprovado;PQC - Inspeção Intermediaria;Verificação 03;Linha 03;1º;Modelo 05;Equipe 1
+22/11/2026 07:37;EX-0424;Aprovado;Start-Up de linha;Verificação 04;Linha 03;1º;Modelo 05;Equipe 2
+22/11/2026 07:46;EX-0425;Aprovado;ESD/EOS;Auditoria semanal;Linha 03;1º;Modelo 05;Equipe 3
+24/11/2026 15:11;EX-0426;Aprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 06;Equipe 3
+24/11/2026 15:20;EX-0427;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 06;Equipe 1
+24/11/2026 15:29;EX-0428;Aprovado;Start-Up de linha;Verificação 03;Linha 04;2º;Modelo 06;Equipe 2
+24/11/2026 15:38;EX-0429;Aprovado;ESD/EOS;Auditoria semanal;Linha 04;2º;Modelo 06;Equipe 3
+24/11/2026 15:47;EX-0430;Aprovado;Validação Raio X;Verificação 01;Linha 04;2º;Modelo 06;Equipe 1
+24/11/2026 15:56;EX-0431;Aprovado;PQC - Inspeção Intermediaria;Verificação 02;Linha 04;2º;Modelo 06;Equipe 2

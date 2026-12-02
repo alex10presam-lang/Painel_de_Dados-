@@ -1,0 +1,289 @@
+﻿Data;Família;Linha;Turno;Modelo;Produzido;Defeitos;Categoria;Defeito;Código do defeito;Estação;Local
+02/06/2026;Família Alfa;Linha 01;1º;Modelo 01;947;10;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+02/06/2026;Família Beta;Linha 01;1º;Modelo 02;855;15;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+02/06/2026;Família Gama;Linha 01;1º;Modelo 03;255;11;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+02/06/2026;Família Delta;Linha 01;1º;Modelo 04;494;26;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+04/06/2026;Família Alfa;Linha 02;2º;Modelo 01;869;8;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+04/06/2026;Família Beta;Linha 02;2º;Modelo 02;214;7;Produção regular;Conector desalinhado;DF02;Montagem;J03
+04/06/2026;Família Gama;Linha 02;2º;Modelo 03;1077;38;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+04/06/2026;Família Delta;Linha 02;2º;Modelo 04;346;10;Produção regular;Conector desalinhado;DF02;Montagem;J03
+06/06/2026;Família Alfa;Linha 03;3º;Modelo 01;529;10;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+06/06/2026;Família Beta;Linha 03;3º;Modelo 02;949;34;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+06/06/2026;Família Gama;Linha 03;3º;Modelo 03;300;5;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+06/06/2026;Família Delta;Linha 03;3º;Modelo 04;1121;63;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+08/06/2026;Família Alfa;Linha 04;1º;Modelo 01;1188;30;Produção regular;Conector desalinhado;DF02;Montagem;J03
+08/06/2026;Família Beta;Linha 04;1º;Modelo 02;734;21;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+08/06/2026;Família Gama;Linha 04;1º;Modelo 03;725;13;Complementação;Conector desalinhado;DF02;Montagem;J03
+08/06/2026;Família Delta;Linha 04;1º;Modelo 04;693;20;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+10/06/2026;Família Alfa;Linha 01;2º;Modelo 01;1161;27;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+10/06/2026;Família Beta;Linha 01;2º;Modelo 02;1000;21;Complementação;Solda insuficiente;DF01;Touch Up;R12
+10/06/2026;Família Gama;Linha 01;2º;Modelo 03;592;23;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+10/06/2026;Família Delta;Linha 01;2º;Modelo 04;875;36;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+12/06/2026;Família Alfa;Linha 02;3º;Modelo 01;314;3;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+12/06/2026;Família Beta;Linha 02;3º;Modelo 02;228;6;Produção regular;Conector desalinhado;DF02;Montagem;J03
+12/06/2026;Família Gama;Linha 02;3º;Modelo 03;217;4;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+12/06/2026;Família Delta;Linha 02;3º;Modelo 04;823;22;Produção regular;Conector desalinhado;DF02;Montagem;J03
+14/06/2026;Família Alfa;Linha 03;1º;Modelo 01;668;6;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+14/06/2026;Família Beta;Linha 03;1º;Modelo 02;535;17;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+14/06/2026;Família Gama;Linha 03;1º;Modelo 03;775;30;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+14/06/2026;Família Delta;Linha 03;1º;Modelo 04;949;39;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+16/06/2026;Família Alfa;Linha 04;2º;Modelo 01;340;4;Produção regular;Conector desalinhado;DF02;Montagem;J03
+16/06/2026;Família Beta;Linha 04;2º;Modelo 02;1116;27;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+16/06/2026;Família Gama;Linha 04;2º;Modelo 03;364;10;Produção regular;Conector desalinhado;DF02;Montagem;J03
+16/06/2026;Família Delta;Linha 04;2º;Modelo 04;562;24;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+18/06/2026;Família Alfa;Linha 01;3º;Modelo 01;979;22;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+18/06/2026;Família Beta;Linha 01;3º;Modelo 02;1068;23;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+18/06/2026;Família Gama;Linha 01;3º;Modelo 03;601;17;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+18/06/2026;Família Delta;Linha 01;3º;Modelo 04;1191;57;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+20/06/2026;Família Alfa;Linha 02;1º;Modelo 01;794;11;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+20/06/2026;Família Beta;Linha 02;1º;Modelo 02;367;12;Complementação;Conector desalinhado;DF02;Montagem;J03
+20/06/2026;Família Gama;Linha 02;1º;Modelo 03;613;21;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+20/06/2026;Família Delta;Linha 02;1º;Modelo 04;1105;25;Produção regular;Conector desalinhado;DF02;Montagem;J03
+22/06/2026;Família Alfa;Linha 03;2º;Modelo 01;638;9;Complementação;Solda insuficiente;DF01;Touch Up;R12
+22/06/2026;Família Beta;Linha 03;2º;Modelo 02;584;16;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+22/06/2026;Família Gama;Linha 03;2º;Modelo 03;211;7;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+22/06/2026;Família Delta;Linha 03;2º;Modelo 04;278;10;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+24/06/2026;Família Alfa;Linha 04;3º;Modelo 01;830;8;Produção regular;Conector desalinhado;DF02;Montagem;J03
+24/06/2026;Família Beta;Linha 04;3º;Modelo 02;635;13;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+24/06/2026;Família Gama;Linha 04;3º;Modelo 03;604;22;Produção regular;Conector desalinhado;DF02;Montagem;J03
+24/06/2026;Família Delta;Linha 04;3º;Modelo 04;1145;47;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+02/07/2026;Família Alfa;Linha 01;2º;Modelo 01;790;11;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+02/07/2026;Família Beta;Linha 01;2º;Modelo 02;634;8;Produção regular;Conector desalinhado;DF02;Montagem;J03
+02/07/2026;Família Gama;Linha 01;2º;Modelo 03;401;11;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+02/07/2026;Família Delta;Linha 01;2º;Modelo 04;707;15;Produção regular;Conector desalinhado;DF02;Montagem;J03
+04/07/2026;Família Alfa;Linha 02;3º;Modelo 01;418;6;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+04/07/2026;Família Beta;Linha 02;3º;Modelo 02;652;16;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+04/07/2026;Família Gama;Linha 02;3º;Modelo 03;647;16;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+04/07/2026;Família Delta;Linha 02;3º;Modelo 04;619;18;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+06/07/2026;Família Alfa;Linha 03;1º;Modelo 01;1128;8;Produção regular;Conector desalinhado;DF02;Montagem;J03
+06/07/2026;Família Beta;Linha 03;1º;Modelo 02;674;10;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+06/07/2026;Família Gama;Linha 03;1º;Modelo 03;842;12;Produção regular;Conector desalinhado;DF02;Montagem;J03
+06/07/2026;Família Delta;Linha 03;1º;Modelo 04;620;18;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+08/07/2026;Família Alfa;Linha 04;2º;Modelo 01;1030;9;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+08/07/2026;Família Beta;Linha 04;2º;Modelo 02;203;2;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+08/07/2026;Família Gama;Linha 04;2º;Modelo 03;659;16;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+08/07/2026;Família Delta;Linha 04;2º;Modelo 04;1196;20;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+10/07/2026;Família Alfa;Linha 01;3º;Modelo 01;299;4;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+10/07/2026;Família Beta;Linha 01;3º;Modelo 02;856;17;Complementação;Conector desalinhado;DF02;Montagem;J03
+10/07/2026;Família Gama;Linha 01;3º;Modelo 03;1060;19;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+10/07/2026;Família Delta;Linha 01;3º;Modelo 04;634;14;Produção regular;Conector desalinhado;DF02;Montagem;J03
+12/07/2026;Família Alfa;Linha 02;1º;Modelo 01;866;14;Complementação;Solda insuficiente;DF01;Touch Up;R12
+12/07/2026;Família Beta;Linha 02;1º;Modelo 02;696;8;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+12/07/2026;Família Gama;Linha 02;1º;Modelo 03;612;10;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+12/07/2026;Família Delta;Linha 02;1º;Modelo 04;560;14;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+14/07/2026;Família Alfa;Linha 03;2º;Modelo 01;339;4;Produção regular;Conector desalinhado;DF02;Montagem;J03
+14/07/2026;Família Beta;Linha 03;2º;Modelo 02;272;4;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+14/07/2026;Família Gama;Linha 03;2º;Modelo 03;725;21;Produção regular;Conector desalinhado;DF02;Montagem;J03
+14/07/2026;Família Delta;Linha 03;2º;Modelo 04;320;12;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+16/07/2026;Família Alfa;Linha 04;3º;Modelo 01;912;11;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+16/07/2026;Família Beta;Linha 04;3º;Modelo 02;746;7;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+16/07/2026;Família Gama;Linha 04;3º;Modelo 03;703;11;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+16/07/2026;Família Delta;Linha 04;3º;Modelo 04;1085;15;Complementação;Solda insuficiente;DF01;Touch Up;R12
+18/07/2026;Família Alfa;Linha 01;1º;Modelo 01;1049;18;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+18/07/2026;Família Beta;Linha 01;1º;Modelo 02;221;4;Produção regular;Conector desalinhado;DF02;Montagem;J03
+18/07/2026;Família Gama;Linha 01;1º;Modelo 03;824;26;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+18/07/2026;Família Delta;Linha 01;1º;Modelo 04;248;8;Produção regular;Conector desalinhado;DF02;Montagem;J03
+20/07/2026;Família Alfa;Linha 02;2º;Modelo 01;816;14;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+20/07/2026;Família Beta;Linha 02;2º;Modelo 02;893;10;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+20/07/2026;Família Gama;Linha 02;2º;Modelo 03;597;17;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+20/07/2026;Família Delta;Linha 02;2º;Modelo 04;501;12;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+22/07/2026;Família Alfa;Linha 03;3º;Modelo 01;584;4;Complementação;Conector desalinhado;DF02;Montagem;J03
+22/07/2026;Família Beta;Linha 03;3º;Modelo 02;394;8;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+22/07/2026;Família Gama;Linha 03;3º;Modelo 03;665;10;Produção regular;Conector desalinhado;DF02;Montagem;J03
+22/07/2026;Família Delta;Linha 03;3º;Modelo 04;767;19;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+24/07/2026;Família Alfa;Linha 04;1º;Modelo 01;833;6;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+24/07/2026;Família Beta;Linha 04;1º;Modelo 02;1137;25;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+24/07/2026;Família Gama;Linha 04;1º;Modelo 03;362;5;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+24/07/2026;Família Delta;Linha 04;1º;Modelo 04;427;7;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+02/08/2026;Família Alfa;Linha 01;3º;Modelo 01;508;11;Complementação;Solda insuficiente;DF01;Touch Up;R12
+02/08/2026;Família Beta;Linha 01;3º;Modelo 02;1153;27;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+02/08/2026;Família Gama;Linha 01;3º;Modelo 03;898;40;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+02/08/2026;Família Delta;Linha 01;3º;Modelo 04;967;38;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+04/08/2026;Família Alfa;Linha 02;1º;Modelo 01;229;4;Produção regular;Conector desalinhado;DF02;Montagem;J03
+04/08/2026;Família Beta;Linha 02;1º;Modelo 02;1026;24;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+04/08/2026;Família Gama;Linha 02;1º;Modelo 03;891;26;Produção regular;Conector desalinhado;DF02;Montagem;J03
+04/08/2026;Família Delta;Linha 02;1º;Modelo 04;754;22;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+06/08/2026;Família Alfa;Linha 03;2º;Modelo 01;671;18;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+06/08/2026;Família Beta;Linha 03;2º;Modelo 02;672;20;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+06/08/2026;Família Gama;Linha 03;2º;Modelo 03;874;38;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+06/08/2026;Família Delta;Linha 03;2º;Modelo 04;327;15;Complementação;Solda insuficiente;DF01;Touch Up;R12
+08/08/2026;Família Alfa;Linha 04;3º;Modelo 01;897;14;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+08/08/2026;Família Beta;Linha 04;3º;Modelo 02;210;8;Produção regular;Conector desalinhado;DF02;Montagem;J03
+08/08/2026;Família Gama;Linha 04;3º;Modelo 03;943;26;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+08/08/2026;Família Delta;Linha 04;3º;Modelo 04;487;31;Produção regular;Conector desalinhado;DF02;Montagem;J03
+10/08/2026;Família Alfa;Linha 01;1º;Modelo 01;596;14;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+10/08/2026;Família Beta;Linha 01;1º;Modelo 02;213;6;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+10/08/2026;Família Gama;Linha 01;1º;Modelo 03;968;47;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+10/08/2026;Família Delta;Linha 01;1º;Modelo 04;291;11;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+12/08/2026;Família Alfa;Linha 02;2º;Modelo 01;742;18;Complementação;Conector desalinhado;DF02;Montagem;J03
+12/08/2026;Família Beta;Linha 02;2º;Modelo 02;463;17;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+12/08/2026;Família Gama;Linha 02;2º;Modelo 03;1181;49;Produção regular;Conector desalinhado;DF02;Montagem;J03
+12/08/2026;Família Delta;Linha 02;2º;Modelo 04;410;17;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+14/08/2026;Família Alfa;Linha 03;3º;Modelo 01;1151;14;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+14/08/2026;Família Beta;Linha 03;3º;Modelo 02;417;14;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+14/08/2026;Família Gama;Linha 03;3º;Modelo 03;726;38;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+14/08/2026;Família Delta;Linha 03;3º;Modelo 04;902;54;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+16/08/2026;Família Alfa;Linha 04;1º;Modelo 01;1157;35;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+16/08/2026;Família Beta;Linha 04;1º;Modelo 02;334;14;Produção regular;Conector desalinhado;DF02;Montagem;J03
+16/08/2026;Família Gama;Linha 04;1º;Modelo 03;896;53;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+16/08/2026;Família Delta;Linha 04;1º;Modelo 04;570;19;Complementação;Conector desalinhado;DF02;Montagem;J03
+18/08/2026;Família Alfa;Linha 01;2º;Modelo 01;766;13;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+18/08/2026;Família Beta;Linha 01;2º;Modelo 02;322;14;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+18/08/2026;Família Gama;Linha 01;2º;Modelo 03;535;29;Complementação;Solda insuficiente;DF01;Touch Up;R12
+18/08/2026;Família Delta;Linha 01;2º;Modelo 04;1033;28;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+20/08/2026;Família Alfa;Linha 02;3º;Modelo 01;375;9;Produção regular;Conector desalinhado;DF02;Montagem;J03
+20/08/2026;Família Beta;Linha 02;3º;Modelo 02;970;46;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+20/08/2026;Família Gama;Linha 02;3º;Modelo 03;1134;65;Produção regular;Conector desalinhado;DF02;Montagem;J03
+20/08/2026;Família Delta;Linha 02;3º;Modelo 04;246;16;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+22/08/2026;Família Alfa;Linha 03;1º;Modelo 01;414;9;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+22/08/2026;Família Beta;Linha 03;1º;Modelo 02;685;32;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+22/08/2026;Família Gama;Linha 03;1º;Modelo 03;406;14;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+22/08/2026;Família Delta;Linha 03;1º;Modelo 04;1179;64;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+24/08/2026;Família Alfa;Linha 04;2º;Modelo 01;993;25;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+24/08/2026;Família Beta;Linha 04;2º;Modelo 02;396;10;Produção regular;Conector desalinhado;DF02;Montagem;J03
+24/08/2026;Família Gama;Linha 04;2º;Modelo 03;671;19;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+24/08/2026;Família Delta;Linha 04;2º;Modelo 04;948;58;Produção regular;Conector desalinhado;DF02;Montagem;J03
+02/09/2026;Família Alfa;Linha 01;1º;Modelo 01;1148;13;Complementação;Conector desalinhado;DF02;Montagem;J03
+02/09/2026;Família Beta;Linha 01;1º;Modelo 02;678;10;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+02/09/2026;Família Gama;Linha 01;1º;Modelo 03;182;6;Produção regular;Conector desalinhado;DF02;Montagem;J03
+02/09/2026;Família Delta;Linha 01;1º;Modelo 04;962;35;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+04/09/2026;Família Alfa;Linha 02;2º;Modelo 01;557;7;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+04/09/2026;Família Beta;Linha 02;2º;Modelo 02;341;7;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+04/09/2026;Família Gama;Linha 02;2º;Modelo 03;219;8;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+04/09/2026;Família Delta;Linha 02;2º;Modelo 04;840;37;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+06/09/2026;Família Alfa;Linha 03;3º;Modelo 01;569;12;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+06/09/2026;Família Beta;Linha 03;3º;Modelo 02;839;22;Produção regular;Conector desalinhado;DF02;Montagem;J03
+06/09/2026;Família Gama;Linha 03;3º;Modelo 03;346;10;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+06/09/2026;Família Delta;Linha 03;3º;Modelo 04;663;33;Complementação;Conector desalinhado;DF02;Montagem;J03
+08/09/2026;Família Alfa;Linha 04;1º;Modelo 01;256;4;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+08/09/2026;Família Beta;Linha 04;1º;Modelo 02;838;10;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+08/09/2026;Família Gama;Linha 04;1º;Modelo 03;622;22;Complementação;Solda insuficiente;DF01;Touch Up;R12
+08/09/2026;Família Delta;Linha 04;1º;Modelo 04;1050;29;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+10/09/2026;Família Alfa;Linha 01;2º;Modelo 01;487;10;Produção regular;Conector desalinhado;DF02;Montagem;J03
+10/09/2026;Família Beta;Linha 01;2º;Modelo 02;1055;25;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+10/09/2026;Família Gama;Linha 01;2º;Modelo 03;692;10;Produção regular;Conector desalinhado;DF02;Montagem;J03
+10/09/2026;Família Delta;Linha 01;2º;Modelo 04;825;16;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+12/09/2026;Família Alfa;Linha 02;3º;Modelo 01;274;2;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+12/09/2026;Família Beta;Linha 02;3º;Modelo 02;190;6;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+12/09/2026;Família Gama;Linha 02;3º;Modelo 03;326;12;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+12/09/2026;Família Delta;Linha 02;3º;Modelo 04;782;28;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+14/09/2026;Família Alfa;Linha 03;1º;Modelo 01;391;8;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+14/09/2026;Família Beta;Linha 03;1º;Modelo 02;270;4;Produção regular;Conector desalinhado;DF02;Montagem;J03
+14/09/2026;Família Gama;Linha 03;1º;Modelo 03;414;10;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+14/09/2026;Família Delta;Linha 03;1º;Modelo 04;1037;30;Produção regular;Conector desalinhado;DF02;Montagem;J03
+16/09/2026;Família Alfa;Linha 04;2º;Modelo 01;854;18;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+16/09/2026;Família Beta;Linha 04;2º;Modelo 02;619;7;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+16/09/2026;Família Gama;Linha 04;2º;Modelo 03;539;20;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+16/09/2026;Família Delta;Linha 04;2º;Modelo 04;649;31;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+18/09/2026;Família Alfa;Linha 01;3º;Modelo 01;224;3;Produção regular;Conector desalinhado;DF02;Montagem;J03
+18/09/2026;Família Beta;Linha 01;3º;Modelo 02;1180;15;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+18/09/2026;Família Gama;Linha 01;3º;Modelo 03;288;11;Complementação;Conector desalinhado;DF02;Montagem;J03
+18/09/2026;Família Delta;Linha 01;3º;Modelo 04;630;14;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+20/09/2026;Família Alfa;Linha 02;1º;Modelo 01;537;5;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+20/09/2026;Família Beta;Linha 02;1º;Modelo 02;1174;36;Complementação;Solda insuficiente;DF01;Touch Up;R12
+20/09/2026;Família Gama;Linha 02;1º;Modelo 03;1161;20;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+20/09/2026;Família Delta;Linha 02;1º;Modelo 04;462;11;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+22/09/2026;Família Alfa;Linha 03;2º;Modelo 01;623;9;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+22/09/2026;Família Beta;Linha 03;2º;Modelo 02;287;7;Produção regular;Conector desalinhado;DF02;Montagem;J03
+22/09/2026;Família Gama;Linha 03;2º;Modelo 03;274;7;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+22/09/2026;Família Delta;Linha 03;2º;Modelo 04;1049;34;Produção regular;Conector desalinhado;DF02;Montagem;J03
+24/09/2026;Família Alfa;Linha 04;3º;Modelo 01;1171;15;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+24/09/2026;Família Beta;Linha 04;3º;Modelo 02;421;11;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+24/09/2026;Família Gama;Linha 04;3º;Modelo 03;1140;21;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+24/09/2026;Família Delta;Linha 04;3º;Modelo 04;1077;31;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+02/10/2026;Família Alfa;Linha 01;2º;Modelo 01;1096;12;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+02/10/2026;Família Beta;Linha 01;2º;Modelo 02;367;7;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+02/10/2026;Família Gama;Linha 01;2º;Modelo 03;644;11;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+02/10/2026;Família Delta;Linha 01;2º;Modelo 04;506;8;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+04/10/2026;Família Alfa;Linha 02;3º;Modelo 01;1094;7;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+04/10/2026;Família Beta;Linha 02;3º;Modelo 02;229;2;Produção regular;Conector desalinhado;DF02;Montagem;J03
+04/10/2026;Família Gama;Linha 02;3º;Modelo 03;408;4;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+04/10/2026;Família Delta;Linha 02;3º;Modelo 04;330;8;Produção regular;Conector desalinhado;DF02;Montagem;J03
+06/10/2026;Família Alfa;Linha 03;1º;Modelo 01;733;7;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+06/10/2026;Família Beta;Linha 03;1º;Modelo 02;326;5;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+06/10/2026;Família Gama;Linha 03;1º;Modelo 03;1195;13;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+06/10/2026;Família Delta;Linha 03;1º;Modelo 04;1179;13;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+08/10/2026;Família Alfa;Linha 04;2º;Modelo 01;473;6;Produção regular;Conector desalinhado;DF02;Montagem;J03
+08/10/2026;Família Beta;Linha 04;2º;Modelo 02;754;5;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+08/10/2026;Família Gama;Linha 04;2º;Modelo 03;525;5;Complementação;Conector desalinhado;DF02;Montagem;J03
+08/10/2026;Família Delta;Linha 04;2º;Modelo 04;455;9;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+10/10/2026;Família Alfa;Linha 01;3º;Modelo 01;217;3;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+10/10/2026;Família Beta;Linha 01;3º;Modelo 02;674;5;Complementação;Solda insuficiente;DF01;Touch Up;R12
+10/10/2026;Família Gama;Linha 01;3º;Modelo 03;1193;15;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+10/10/2026;Família Delta;Linha 01;3º;Modelo 04;1112;19;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+12/10/2026;Família Alfa;Linha 02;1º;Modelo 01;1195;12;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+12/10/2026;Família Beta;Linha 02;1º;Modelo 02;201;4;Produção regular;Conector desalinhado;DF02;Montagem;J03
+12/10/2026;Família Gama;Linha 02;1º;Modelo 03;229;3;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+12/10/2026;Família Delta;Linha 02;1º;Modelo 04;573;9;Produção regular;Conector desalinhado;DF02;Montagem;J03
+14/10/2026;Família Alfa;Linha 03;2º;Modelo 01;245;3;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+14/10/2026;Família Beta;Linha 03;2º;Modelo 02;497;6;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+14/10/2026;Família Gama;Linha 03;2º;Modelo 03;876;19;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+14/10/2026;Família Delta;Linha 03;2º;Modelo 04;594;16;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+16/10/2026;Família Alfa;Linha 04;3º;Modelo 01;563;5;Produção regular;Conector desalinhado;DF02;Montagem;J03
+16/10/2026;Família Beta;Linha 04;3º;Modelo 02;476;4;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+16/10/2026;Família Gama;Linha 04;3º;Modelo 03;888;10;Produção regular;Conector desalinhado;DF02;Montagem;J03
+16/10/2026;Família Delta;Linha 04;3º;Modelo 04;967;14;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+18/10/2026;Família Alfa;Linha 01;1º;Modelo 01;188;2;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+18/10/2026;Família Beta;Linha 01;1º;Modelo 02;211;3;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+18/10/2026;Família Gama;Linha 01;1º;Modelo 03;236;5;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+18/10/2026;Família Delta;Linha 01;1º;Modelo 04;782;15;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+20/10/2026;Família Alfa;Linha 02;2º;Modelo 01;982;12;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+20/10/2026;Família Beta;Linha 02;2º;Modelo 02;538;7;Complementação;Conector desalinhado;DF02;Montagem;J03
+20/10/2026;Família Gama;Linha 02;2º;Modelo 03;1033;20;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+20/10/2026;Família Delta;Linha 02;2º;Modelo 04;1138;16;Produção regular;Conector desalinhado;DF02;Montagem;J03
+22/10/2026;Família Alfa;Linha 03;3º;Modelo 01;845;9;Complementação;Solda insuficiente;DF01;Touch Up;R12
+22/10/2026;Família Beta;Linha 03;3º;Modelo 02;1076;13;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+22/10/2026;Família Gama;Linha 03;3º;Modelo 03;592;12;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+22/10/2026;Família Delta;Linha 03;3º;Modelo 04;817;14;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+24/10/2026;Família Alfa;Linha 04;1º;Modelo 01;758;7;Produção regular;Conector desalinhado;DF02;Montagem;J03
+24/10/2026;Família Beta;Linha 04;1º;Modelo 02;749;12;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+24/10/2026;Família Gama;Linha 04;1º;Modelo 03;527;10;Produção regular;Conector desalinhado;DF02;Montagem;J03
+24/10/2026;Família Delta;Linha 04;1º;Modelo 04;532;14;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+02/11/2026;Família Alfa;Linha 01;3º;Modelo 01;1030;9;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+02/11/2026;Família Beta;Linha 01;3º;Modelo 02;526;9;Produção regular;Conector desalinhado;DF02;Montagem;J03
+02/11/2026;Família Gama;Linha 01;3º;Modelo 03;255;6;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+02/11/2026;Família Delta;Linha 01;3º;Modelo 04;599;9;Produção regular;Conector desalinhado;DF02;Montagem;J03
+04/11/2026;Família Alfa;Linha 02;1º;Modelo 01;523;4;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+04/11/2026;Família Beta;Linha 02;1º;Modelo 02;1184;11;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+04/11/2026;Família Gama;Linha 02;1º;Modelo 03;987;11;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+04/11/2026;Família Delta;Linha 02;1º;Modelo 04;332;10;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+06/11/2026;Família Alfa;Linha 03;2º;Modelo 01;441;6;Produção regular;Conector desalinhado;DF02;Montagem;J03
+06/11/2026;Família Beta;Linha 03;2º;Modelo 02;1024;10;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+06/11/2026;Família Gama;Linha 03;2º;Modelo 03;384;5;Produção regular;Conector desalinhado;DF02;Montagem;J03
+06/11/2026;Família Delta;Linha 03;2º;Modelo 04;495;8;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+08/11/2026;Família Alfa;Linha 04;3º;Modelo 01;555;4;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+08/11/2026;Família Beta;Linha 04;3º;Modelo 02;222;2;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+08/11/2026;Família Gama;Linha 04;3º;Modelo 03;287;6;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+08/11/2026;Família Delta;Linha 04;3º;Modelo 04;803;15;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+10/11/2026;Família Alfa;Linha 01;1º;Modelo 01;515;5;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+10/11/2026;Família Beta;Linha 01;1º;Modelo 02;785;7;Complementação;Conector desalinhado;DF02;Montagem;J03
+10/11/2026;Família Gama;Linha 01;1º;Modelo 03;319;7;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+10/11/2026;Família Delta;Linha 01;1º;Modelo 04;379;11;Produção regular;Conector desalinhado;DF02;Montagem;J03
+12/11/2026;Família Alfa;Linha 02;2º;Modelo 01;364;3;Complementação;Solda insuficiente;DF01;Touch Up;R12
+12/11/2026;Família Beta;Linha 02;2º;Modelo 02;922;17;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+12/11/2026;Família Gama;Linha 02;2º;Modelo 03;1116;30;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+12/11/2026;Família Delta;Linha 02;2º;Modelo 04;877;20;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+14/11/2026;Família Alfa;Linha 03;3º;Modelo 01;1101;13;Produção regular;Conector desalinhado;DF02;Montagem;J03
+14/11/2026;Família Beta;Linha 03;3º;Modelo 02;760;11;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+14/11/2026;Família Gama;Linha 03;3º;Modelo 03;207;4;Produção regular;Conector desalinhado;DF02;Montagem;J03
+14/11/2026;Família Delta;Linha 03;3º;Modelo 04;511;13;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+16/11/2026;Família Alfa;Linha 04;1º;Modelo 01;377;2;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+16/11/2026;Família Beta;Linha 04;1º;Modelo 02;1106;9;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+16/11/2026;Família Gama;Linha 04;1º;Modelo 03;782;14;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+16/11/2026;Família Delta;Linha 04;1º;Modelo 04;661;13;Complementação;Solda insuficiente;DF01;Touch Up;R12
+18/11/2026;Família Alfa;Linha 01;2º;Modelo 01;297;3;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+18/11/2026;Família Beta;Linha 01;2º;Modelo 02;1067;8;Produção regular;Conector desalinhado;DF02;Montagem;J03
+18/11/2026;Família Gama;Linha 01;2º;Modelo 03;1175;17;Complementação;Etiqueta deslocada;DF04;Inspeção final;L01
+18/11/2026;Família Delta;Linha 01;2º;Modelo 04;219;6;Produção regular;Conector desalinhado;DF02;Montagem;J03
+20/11/2026;Família Alfa;Linha 02;3º;Modelo 01;446;5;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+20/11/2026;Família Beta;Linha 02;3º;Modelo 02;937;10;Complementação;Falha no teste elétrico;DF03;Teste funcional;TP04
+20/11/2026;Família Gama;Linha 02;3º;Modelo 03;649;14;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+20/11/2026;Família Delta;Linha 02;3º;Modelo 04;839;14;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+22/11/2026;Família Alfa;Linha 03;1º;Modelo 01;222;2;Complementação;Conector desalinhado;DF02;Montagem;J03
+22/11/2026;Família Beta;Linha 03;1º;Modelo 02;1187;16;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+22/11/2026;Família Gama;Linha 03;1º;Modelo 03;357;9;Produção regular;Conector desalinhado;DF02;Montagem;J03
+22/11/2026;Família Delta;Linha 03;1º;Modelo 04;345;5;Produção regular;Etiqueta deslocada;DF04;Inspeção final;L01
+24/11/2026;Família Alfa;Linha 04;2º;Modelo 01;1141;10;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+24/11/2026;Família Beta;Linha 04;2º;Modelo 02;251;5;Produção regular;Solda insuficiente;DF01;Touch Up;R12
+24/11/2026;Família Gama;Linha 04;2º;Modelo 03;289;8;Produção regular;Falha no teste elétrico;DF03;Teste funcional;TP04
+24/11/2026;Família Delta;Linha 04;2º;Modelo 04;261;8;Produção regular;Solda insuficiente;DF01;Touch Up;R12
